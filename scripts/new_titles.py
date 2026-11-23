@@ -53,7 +53,7 @@ def candidates(raw_dir):
     for v in vids:
         if v["status"] != "published" or not v.get("published_at") or v["published_at"][:10] < cutoff:
             continue
-        if re.search(r"\bLIVE\b|Live Event recording|\(Trailer\)", v["title"]):
+        if re.search(r"\bLIVE\b|Live Event recording|\(Trailer\)|Video Banner", v["title"]):
             continue
         bucket, typ, show, clean = b.classify(v["id"], v["title"])
         bucket = b.own_bucket.get(show, bucket)

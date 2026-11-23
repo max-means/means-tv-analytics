@@ -69,6 +69,10 @@
     {
       "regex": "^Episode \\d+: ",
       "series": "CAPITALISM (6-part series)"
+    },
+    {
+      "regex": " \\| Unicorn Riot$",
+      "series": "Unicorn Riot"
     }
   ],
   "series_ids": {
