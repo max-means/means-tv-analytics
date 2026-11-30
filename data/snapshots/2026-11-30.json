@@ -1,0 +1,3616 @@
+{
+ "date": "2026-11-30",
+ "store": {
+  "as_of": "2026-11-30",
+  "prior_month_as_of": "2026-10-31",
+  "mrr": {
+   "amount": 61520.71,
+   "currency": "USD",
+   "source": "uscreen_subscription_normalized"
+  },
+  "mrr_prior_month": {
+   "amount": 61475.09,
+   "currency": "USD",
+   "source": "uscreen_subscription_normalized"
+  },
+  "active_subscribers": 8143,
+  "active_subscribers_prior_month": 8016,
+  "in_trial": 66,
+  "in_trial_prior_month": 33,
+  "confidence": null
+ },
+ "windows": {
+  "30d": {
+   "days": 30,
+   "items": [
+    {
+     "id": 4427254,
+     "title": "The Economics of Anti-Intellectualism",
+     "full_title": "The Economics of Anti-Intellectualism | Unlearning Economics",
+     "show": "Unlearning Economics",
+     "bucket": "creator",
+     "type": "Creator",
+     "views": 299,
+     "watch_hours": 237.4,
+     "avg_min": 47.6
+    },
+    {
+     "id": 4432316,
+     "title": "MMN Daily · November 10, 2026",
+     "full_title": "November 10, 2026 | MMN Daily",
+     "show": "Means Morning News",
+     "bucket": "mmn",
+     "type": "Means Original",
+     "views": 469,
+     "watch_hours": 135.7,
+     "avg_min": 17.4
+    },
+    {
+     "id": 4428135,
+     "title": "MMN Daily · November 6, 2026",
+     "full_title": "November 6, 2026 | MMN Daily",
+     "show": "Means Morning News",
+     "bucket": "mmn",
+     "type": "Means Original",
+     "views": 530,
+     "watch_hours": 132.1,
+     "avg_min": 15.0
+    },
+    {
+     "id": 4429462,
+     "title": "A No-Nonsense Guide to the Liberal Counter-Coup Unfolding All Around You",
+     "full_title": "A No-Nonsense Guide to the Liberal Counter-Coup Unfolding All Around You | NonCompete",
+     "show": "NonCompete",
+     "bucket": "creator",
+     "type": "Creator",
+     "views": 217,
+     "watch_hours": 117.5,
+     "avg_min": 32.5
+    },
+    {
+     "id": 4424278,
+     "title": "MMN Daily · November 3, 2026",
+     "full_title": "November 3, 2026 | MMN Daily",
+     "show": "Means Morning News",
+     "bucket": "mmn",
+     "type": "Means Original",
+     "views": 441,
+     "watch_hours": 114.5,
+     "avg_min": 15.6
+    },
+    {
+     "id": 4447943,
+     "title": "MMN Daily · November 20, 2026",
+     "full_title": "November 20, 2026 | MMN Daily",
+     "show": "Means Morning News",
+     "bucket": "mmn",
+     "type": "Means Original",
+     "views": 484,
+     "watch_hours": 111.0,
+     "avg_min": 13.8
+    },
+    {
+     "id": 4446111,
+     "title": "MMN Daily · November 19, 2026",
+     "full_title": "November 19, 2026 | MMN Daily",
+     "show": "Means Morning News",
+     "bucket": "mmn",
+     "type": "Means Original",
+     "views": 431,
+     "watch_hours": 108.7,
+     "avg_min": 15.1
+    },
+    {
+     "id": 4427082,
+     "title": "MMN Daily · November 5, 2026",
+     "full_title": "November 5, 2026 | MMN Daily",
+     "show": "Means Morning News",
+     "bucket": "mmn",
+     "type": "Means Original",
+     "views": 427,
+     "watch_hours": 108.3,
+     "avg_min": 15.2
+    },
+    {
+     "id": 4434300,
+     "title": "Yes, Ground News Is A Psyop",
+     "full_title": "Yes, Ground News Is A Psyop | Second Thought",
+     "show": "Second Thought",
+     "bucket": "creator",
+     "type": "Creator",
+     "views": 408,
+     "watch_hours": 107.5,
+     "avg_min": 15.8
+    },
+    {
+     "id": 4436930,
+     "title": "MMN Daily · November 13, 2026",
+     "full_title": "November 13, 2026 | MMN Daily",
+     "show": "Means Morning News",
+     "bucket": "mmn",
+     "type": "Means Original",
+     "views": 402,
+     "watch_hours": 107.1,
+     "avg_min": 16.0
+    },
+    {
+     "id": 4419229,
+     "title": "A.I. is a Weapon",
+     "full_title": "A.I. is a Weapon | By Any Means",
+     "show": "By Any Means",
+     "bucket": "other",
+     "type": "Means Original",
+     "views": 179,
+     "watch_hours": 97.3,
+     "avg_min": 32.6
+    },
+    {
+     "id": 4454021,
+     "title": "MMN Daily · November 24, 2026",
+     "full_title": "November 24, 2026 | MMN Daily",
+     "show": "Means Morning News",
+     "bucket": "mmn",
+     "type": "Means Original",
+     "views": 352,
+     "watch_hours": 89.4,
+     "avg_min": 15.2
+    },
+    {
+     "id": 4437412,
+     "title": "Breitbart - Episode 259",
+     "full_title": "Breitbart - Episode 259 | The Deprogram",
+     "show": "The Deprogram",
+     "bucket": "creator",
+     "type": "Creator",
+     "views": 154,
+     "watch_hours": 74.5,
+     "avg_min": 29.0
+    },
+    {
+     "id": 4455528,
+     "title": "MMN Daily · November 25, 2026",
+     "full_title": "November 25, 2026 | MMN Daily",
+     "show": "Means Morning News",
+     "bucket": "mmn",
+     "type": "Means Original",
+     "views": 325,
+     "watch_hours": 70.0,
+     "avg_min": 12.9
+    },
+    {
+     "id": 4433788,
+     "title": "MMN Daily · November 11, 2026",
+     "full_title": "November 11, 2026 | MMN Daily",
+     "show": "Means Morning News",
+     "bucket": "mmn",
+     "type": "Means Original",
+     "views": 285,
+     "watch_hours": 66.0,
+     "avg_min": 13.9
+    },
+    {
+     "id": 4419152,
+     "title": "MMN Daily · October 30, 2026",
+     "full_title": "October 30, 2026 | MMN Daily",
+     "show": "Means Morning News",
+     "bucket": "mmn",
+     "type": "Means Original",
+     "views": 280,
+     "watch_hours": 65.8,
+     "avg_min": 14.1
+    },
+    {
+     "id": 4454160,
+     "title": "Enshittification.",
+     "full_title": "Enshittification. | Second Thought",
+     "show": "Second Thought",
+     "bucket": "creator",
+     "type": "Creator",
+     "views": 274,
+     "watch_hours": 61.8,
+     "avg_min": 13.5
+    },
+    {
+     "id": 4455267,
+     "title": "The Labour Theory of Value on Trial",
+     "full_title": "The Labour Theory of Value on Trial | Unlearning Economics",
+     "show": "Unlearning Economics",
+     "bucket": "creator",
+     "type": "Creator",
+     "views": 181,
+     "watch_hours": 61.6,
+     "avg_min": 20.4
+    },
+    {
+     "id": 4246772,
+     "title": "Cuba After Castro: The Island in the Crosshairs",
+     "full_title": "Cuba After Castro: The Island in the Crosshairs",
+     "show": "Cuba After Castro: The Island in the Crosshairs",
+     "bucket": "other",
+     "type": "Film",
+     "views": 103,
+     "watch_hours": 57.0,
+     "avg_min": 33.2
+    },
+    {
+     "id": 4442571,
+     "title": "MMN Daily · November 17, 2026",
+     "full_title": "November 17, 2026 | MMN Daily",
+     "show": "Means Morning News",
+     "bucket": "mmn",
+     "type": "Means Original",
+     "views": 242,
+     "watch_hours": 56.6,
+     "avg_min": 14.0
+    },
+    {
+     "id": 4423057,
+     "title": "Dockworkers SHUT DOWN 113 ports in worldwide strike! Oct 2026",
+     "full_title": "Dockworkers SHUT DOWN 113 ports in worldwide strike! Oct 2026 | Positive Leftist News",
+     "show": "Positive Leftist News",
+     "bucket": "creator",
+     "type": "Creator",
+     "views": 202,
+     "watch_hours": 54.7,
+     "avg_min": 16.3
+    },
+    {
+     "id": 4435110,
+     "title": "MMN Daily · November 12, 2026",
+     "full_title": "November 12, 2026 | MMN Daily",
+     "show": "Means Morning News",
+     "bucket": "mmn",
+     "type": "Means Original",
+     "views": 226,
+     "watch_hours": 49.8,
+     "avg_min": 13.2
+    },
+    {
+     "id": 4444222,
+     "title": "MMN Daily · November 18, 2026",
+     "full_title": "November 18, 2026 | MMN Daily",
+     "show": "Means Morning News",
+     "bucket": "mmn",
+     "type": "Means Original",
+     "views": 221,
+     "watch_hours": 49.6,
+     "avg_min": 13.5
+    },
+    {
+     "id": 4429463,
+     "title": "The Curios Case of the Anti Imperialist American (Ft. James Ray) - Episode 258",
+     "full_title": "The Curios Case of the Anti Imperialist American (Ft. James Ray) - Episode 258 | The Deprogram",
+     "show": "The Deprogram",
+     "bucket": "creator",
+     "type": "Creator",
+     "views": 78,
+     "watch_hours": 44.8,
+     "avg_min": 34.4
+    },
+    {
+     "id": 4454278,
+     "title": "@iheartunions",
+     "full_title": "@iheartunions | By Any Means",
+     "show": "By Any Means",
+     "bucket": "other",
+     "type": "Means Original",
+     "views": 74,
+     "watch_hours": 42.5,
+     "avg_min": 34.4
+    },
+    {
+     "id": 4418321,
+     "title": "You're Paying For This",
+     "full_title": "You're Paying For This | Second Thought",
+     "show": "Second Thought",
+     "bucket": "creator",
+     "type": "Creator",
+     "views": 200,
+     "watch_hours": 40.8,
+     "avg_min": 12.3
+    },
+    {
+     "id": 4451470,
+     "title": "Why Tech Billionaires Want to Kill the Personal Computer",
+     "full_title": "Why Tech Billionaires Want to Kill the Personal Computer | NonCompete",
+     "show": "NonCompete",
+     "bucket": "creator",
+     "type": "Creator",
+     "views": 94,
+     "watch_hours": 40.8,
+     "avg_min": 26.1
+    },
+    {
+     "id": 4442694,
+     "title": "Christopher Hitchens was a terrible human being",
+     "full_title": "Christopher Hitchens was a terrible human being | Hakim",
+     "show": "Hakim",
+     "bucket": "creator",
+     "type": "Creator",
+     "views": 200,
+     "watch_hours": 35.2,
+     "avg_min": 10.6
+    },
+    {
+     "id": 4450952,
+     "title": "Everything is Chipotle Now",
+     "full_title": "Everything is Chipotle Now | Michael Burns",
+     "show": "Michael Burns",
+     "bucket": "creator",
+     "type": "Creator",
+     "views": 103,
+     "watch_hours": 34.7,
+     "avg_min": 20.2
+    },
+    {
+     "id": 4429872,
+     "title": "James Baldwin, Black Men, and The Will To (Not) Change",
+     "full_title": "James Baldwin, Black Men, and The Will To (Not) Change | Prince Shakur",
+     "show": "Prince Shakur",
+     "bucket": "creator",
+     "type": "Creator",
+     "views": 138,
+     "watch_hours": 34.2,
+     "avg_min": 14.9
+    },
+    {
+     "id": 4435550,
+     "title": "Japan's First Feminists Were More Radical Than You Think",
+     "full_title": "Japan's First Feminists Were More Radical Than You Think | Meeka le Fay",
+     "show": "Meeka le Fay",
+     "bucket": "creator",
+     "type": "Creator",
+     "views": 120,
+     "watch_hours": 30.9,
+     "avg_min": 15.4
+    },
+    {
+     "id": 4446820,
+     "title": "Why Does Modern Life Feel So Empty?",
+     "full_title": "Why Does Modern Life Feel So Empty? | Our Changing Climate",
+     "show": "Our Changing Climate",
+     "bucket": "creator",
+     "type": "Creator",
+     "views": 159,
+     "watch_hours": 29.0,
+     "avg_min": 10.9
+    },
+    {
+     "id": 4286890,
+     "title": "Leviathan",
+     "full_title": "Leviathan",
+     "show": "Leviathan",
+     "bucket": "other",
+     "type": "Film",
+     "views": 117,
+     "watch_hours": 27.0,
+     "avg_min": 13.8
+    },
+    {
+     "id": 4446822,
+     "title": "\"Human Waves\" and the Myth of the Eastern Horde",
+     "full_title": "\"Human Waves\" and the Myth of the Eastern Horde | The Marxist Project",
+     "show": "The Marxist Project",
+     "bucket": "creator",
+     "type": "Creator",
+     "views": 97,
+     "watch_hours": 26.4,
+     "avg_min": 16.3
+    },
+    {
+     "id": 4446821,
+     "title": "The Economy After Capitalism | An Interview w/ INDEP",
+     "full_title": "The Economy After Capitalism | An Interview w/ INDEP | The Marxist Project",
+     "show": "The Marxist Project",
+     "bucket": "creator",
+     "type": "Creator",
+     "views": 82,
+     "watch_hours": 26.3,
+     "avg_min": 19.3
+    },
+    {
+     "id": 3882743,
+     "title": "UNION",
+     "full_title": "UNION",
+     "show": "UNION",
+     "bucket": "other",
+     "type": "Film",
+     "views": 31,
+     "watch_hours": 26.3,
+     "avg_min": 50.9
+    },
+    {
+     "id": 4452472,
+     "title": "Vladimir Lenin's Early Contributions to Marxism - Marxist Theory 101",
+     "full_title": "Vladimir Lenin's Early Contributions to Marxism - Marxist Theory 101 | Luna Oi!",
+     "show": "Luna Oi!",
+     "bucket": "creator",
+     "type": "Creator",
+     "views": 94,
+     "watch_hours": 24.4,
+     "avg_min": 15.6
+    },
+    {
+     "id": 4325978,
+     "title": "The $100,000,000 War for the Environment (FULL SERIES)",
+     "full_title": "The $100,000,000 War for the Environment (FULL SERIES) | Our Changing Climate",
+     "show": "Our Changing Climate",
+     "bucket": "creator",
+     "type": "Creator",
+     "views": 33,
+     "watch_hours": 24.4,
+     "avg_min": 44.3
+    },
+    {
+     "id": 4425722,
+     "title": "MMN Daily · November 4, 2026",
+     "full_title": "November 4, 2026 | MMN Daily",
+     "show": "Means Morning News",
+     "bucket": "mmn",
+     "type": "Means Original",
+     "views": 139,
+     "watch_hours": 24.3,
+     "avg_min": 10.5
+    },
+    {
+     "id": 4412533,
+     "title": "Overzelous Zionism (Ft. Overzealots) - Episode 256",
+     "full_title": "Overzelous Zionism (Ft. Overzealots) - Episode 256 | The Deprogram",
+     "show": "The Deprogram",
+     "bucket": "creator",
+     "type": "Creator",
+     "views": 30,
+     "watch_hours": 23.3,
+     "avg_min": 46.6
+    },
+    {
+     "id": 4423208,
+     "title": "Cautious Brazilian and Serbian Wins, Fake US - Iraq withdrawal and Global Uprisings - Episode 257",
+     "full_title": "Cautious Brazilian and Serbian Wins, Fake US - Iraq withdrawal and Global Uprisings - Episode 257 | The Deprogram",
+     "show": "The Deprogram",
+     "bucket": "creator",
+     "type": "Creator",
+     "views": 107,
+     "watch_hours": 22.1,
+     "avg_min": 12.4
+    },
+    {
+     "id": 4418073,
+     "title": "My Man Godfrey",
+     "full_title": "My Man Godfrey",
+     "show": "My Man Godfrey",
+     "bucket": "other",
+     "type": "Film",
+     "views": 36,
+     "watch_hours": 21.6,
+     "avg_min": 36.0
+    },
+    {
+     "id": 4452110,
+     "title": "TIME FOR CHANGE: Why the IAM Union Supports Chris Van Hollen for Majority Leader",
+     "full_title": "TIME FOR CHANGE: Why the IAM Union Supports Chris Van Hollen for Majority Leader | TVLR",
+     "show": "The Valley Labor Report",
+     "bucket": "creator",
+     "type": "Creator",
+     "views": 25,
+     "watch_hours": 20.1,
+     "avg_min": 48.2
+    },
+    {
+     "id": 1776715,
+     "title": "Worlds of Ursula K. Le Guin",
+     "full_title": "Worlds of Ursula K. Le Guin",
+     "show": "Worlds of Ursula K. Le Guin",
+     "bucket": "other",
+     "type": "Film",
+     "views": 43,
+     "watch_hours": 18.7,
+     "avg_min": 26.1
+    },
+    {
+     "id": 4418082,
+     "title": "The Chinese Connection",
+     "full_title": "The Chinese Connection",
+     "show": "The Chinese Connection",
+     "bucket": "other",
+     "type": "Film",
+     "views": 51,
+     "watch_hours": 18.1,
+     "avg_min": 21.3
+    },
+    {
+     "id": 4393992,
+     "title": "Why America Supports Israel: The Full Story",
+     "full_title": "Why America Supports Israel: The Full Story | 1Dime",
+     "show": "1Dime",
+     "bucket": "creator",
+     "type": "Creator",
+     "views": 21,
+     "watch_hours": 17.6,
+     "avg_min": 50.2
+    },
+    {
+     "id": 3086491,
+     "title": "(English CC) Red Army / P.F.L.P: Declaration of World War",
+     "full_title": "(English CC) Red Army / P.F.L.P: Declaration of World War",
+     "show": "(English CC) Red Army / P.F.L.P: Declaration of World War",
+     "bucket": "other",
+     "type": "Film",
+     "views": 71,
+     "watch_hours": 17.5,
+     "avg_min": 14.8
+    },
+    {
+     "id": 4418077,
+     "title": "Salt of the Earth",
+     "full_title": "Salt of the Earth",
+     "show": "Salt of the Earth",
+     "bucket": "other",
+     "type": "Film",
+     "views": 28,
+     "watch_hours": 17.4,
+     "avg_min": 37.2
+    },
+    {
+     "id": 4418075,
+     "title": "Revolution of the Heart: The Dorothy Day Story",
+     "full_title": "Revolution of the Heart: The Dorothy Day Story",
+     "show": "Revolution of the Heart: The Dorothy Day Story",
+     "bucket": "other",
+     "type": "Film",
+     "views": 30,
+     "watch_hours": 17.3,
+     "avg_min": 34.7
+    },
+    {
+     "id": 4417783,
+     "title": "MMN Daily · October 29, 2026",
+     "full_title": "October 29, 2026 | MMN Daily",
+     "show": "Means Morning News",
+     "bucket": "mmn",
+     "type": "Means Original",
+     "views": 88,
+     "watch_hours": 17.3,
+     "avg_min": 11.8
+    },
+    {
+     "id": 2082426,
+     "title": "Revolution Selfie: The Red Battalion",
+     "full_title": "Revolution Selfie: The Red Battalion",
+     "show": "Revolution Selfie: The Red Battalion",
+     "bucket": "other",
+     "type": "Film",
+     "views": 22,
+     "watch_hours": 17.1,
+     "avg_min": 46.6
+    },
+    {
+     "id": 4358164,
+     "title": "Existentialism, Socialism, Buddhism and The Modern Revolutionary Spirit (Ft. RevLeft) - Episode 252",
+     "full_title": "Existentialism, Socialism, Buddhism and The Modern Revolutionary Spirit (Ft. RevLeft) - Episode 252 | The Deprogram",
+     "show": "The Deprogram",
+     "bucket": "creator",
+     "type": "Creator",
+     "views": 14,
+     "watch_hours": 17.0,
+     "avg_min": 72.7
+    },
+    {
+     "id": 4418084,
+     "title": "The Little Shop of Horrors",
+     "full_title": "The Little Shop of Horrors",
+     "show": "The Little Shop of Horrors",
+     "bucket": "other",
+     "type": "Film",
+     "views": 57,
+     "watch_hours": 15.7,
+     "avg_min": 16.5
+    },
+    {
+     "id": 302806,
+     "title": "Gaza Fights for Freedom",
+     "full_title": "Gaza Fights for Freedom",
+     "show": "Gaza Fights for Freedom",
+     "bucket": "other",
+     "type": "Film",
+     "views": 43,
+     "watch_hours": 14.8,
+     "avg_min": 20.7
+    },
+    {
+     "id": 4367975,
+     "title": "The Hobbit",
+     "full_title": "The Hobbit",
+     "show": "The Hobbit",
+     "bucket": "other",
+     "type": "Film",
+     "views": 33,
+     "watch_hours": 14.7,
+     "avg_min": 26.7
+    },
+    {
+     "id": 4404609,
+     "title": "Second Thought After Dark: Tech Bro Futurism",
+     "full_title": "Second Thought After Dark: Tech Bro Futurism | Second Thought",
+     "show": "Second Thought",
+     "bucket": "creator",
+     "type": "Creator",
+     "views": 86,
+     "watch_hours": 14.2,
+     "avg_min": 9.9
+    },
+    {
+     "id": 4412532,
+     "title": "Why Do Boomers Suck So Bad?",
+     "full_title": "Why Do Boomers Suck So Bad? | Hakim",
+     "show": "Hakim",
+     "bucket": "creator",
+     "type": "Creator",
+     "views": 62,
+     "watch_hours": 13.6,
+     "avg_min": 13.2
+    },
+    {
+     "id": 4448134,
+     "title": "The Monthly Review (Ft. Arun Kundnani) - Episode 260",
+     "full_title": "The Monthly Review (Ft. Arun Kundnani) - Episode 260 | The Deprogram",
+     "show": "The Deprogram",
+     "bucket": "creator",
+     "type": "Creator",
+     "views": 33,
+     "watch_hours": 13.4,
+     "avg_min": 24.4
+    },
+    {
+     "id": 3686574,
+     "title": "Thomas Sowell Is Worse Than I Thought",
+     "full_title": "Thomas Sowell Is Worse Than I Thought | Unlearning Economics",
+     "show": "Unlearning Economics",
+     "bucket": "creator",
+     "type": "Creator",
+     "views": 16,
+     "watch_hours": 13.1,
+     "avg_min": 49.2
+    },
+    {
+     "id": 4393989,
+     "title": "Neoliberalism is rotting your brain (and you're paying for it)",
+     "full_title": "Neoliberalism is rotting your brain (and you're paying for it) | revolutionaryth0t",
+     "show": "revolutionaryth0t",
+     "bucket": "creator",
+     "type": "Creator",
+     "views": 59,
+     "watch_hours": 12.9,
+     "avg_min": 13.1
+    },
+    {
+     "id": 4396277,
+     "title": "Are Gen Z More Right Wing?",
+     "full_title": "Are Gen Z More Right Wing? | Moss Planet",
+     "show": "Moss Planet",
+     "bucket": "creator",
+     "type": "Creator",
+     "views": 25,
+     "watch_hours": 12.6,
+     "avg_min": 30.2
+    },
+    {
+     "id": 4418066,
+     "title": "Charade",
+     "full_title": "Charade",
+     "show": "Charade",
+     "bucket": "other",
+     "type": "Film",
+     "views": 18,
+     "watch_hours": 12.4,
+     "avg_min": 41.2
+    },
+    {
+     "id": 3894495,
+     "title": "Episode 1: Adam Smith, The Birth of the Free Market",
+     "full_title": "Episode 1: Adam Smith, The Birth of the Free Market",
+     "show": "CAPITALISM (6-part series)",
+     "bucket": "other",
+     "type": "Series",
+     "views": 45,
+     "watch_hours": 12.0,
+     "avg_min": 16.0
+    },
+    {
+     "id": 4418081,
+     "title": "The Brother from Another Planet",
+     "full_title": "The Brother from Another Planet",
+     "show": "The Brother from Another Planet",
+     "bucket": "other",
+     "type": "Film",
+     "views": 31,
+     "watch_hours": 12.0,
+     "avg_min": 23.2
+    },
+    {
+     "id": 4418083,
+     "title": "The Cocoanuts",
+     "full_title": "The Cocoanuts",
+     "show": "The Cocoanuts",
+     "bucket": "other",
+     "type": "Film",
+     "views": 26,
+     "watch_hours": 11.7,
+     "avg_min": 27.0
+    },
+    {
+     "id": 4451471,
+     "title": "Sunrise on The Reaping & The \"Failed\" Revolution [spoilers]",
+     "full_title": "Sunrise on The Reaping & The \"Failed\" Revolution [spoilers] | Prince Shakur",
+     "show": "Prince Shakur",
+     "bucket": "creator",
+     "type": "Creator",
+     "views": 47,
+     "watch_hours": 11.3,
+     "avg_min": 14.5
+    },
+    {
+     "id": 4344643,
+     "title": "Battle Of Blaire Mountain - Episode 251",
+     "full_title": "Battle Of Blaire Mountain - Episode 251 | The Deprogram",
+     "show": "The Deprogram",
+     "bucket": "creator",
+     "type": "Creator",
+     "views": 12,
+     "watch_hours": 11.1,
+     "avg_min": 55.4
+    },
+    {
+     "id": 4446819,
+     "title": "The Monster El Niño About to Cause Global Catastrophe",
+     "full_title": "The Monster El Niño About to Cause Global Catastrophe | Our Changing Climate",
+     "show": "Our Changing Climate",
+     "bucket": "creator",
+     "type": "Creator",
+     "views": 155,
+     "watch_hours": 10.6,
+     "avg_min": 4.1
+    },
+    {
+     "id": 1945847,
+     "title": "ELECTION NIGHT '22 with Sam Sacks & Eugene Puryear",
+     "full_title": "ELECTION NIGHT '22 with Sam Sacks & Eugene Puryear",
+     "show": "Means TV Specials",
+     "bucket": "other",
+     "type": "Means Original",
+     "views": 22,
+     "watch_hours": 10.5,
+     "avg_min": 28.7
+    },
+    {
+     "id": 3982198,
+     "title": "Everything Was Already AI",
+     "full_title": "Everything Was Already AI | Unlearning Economics",
+     "show": "Unlearning Economics",
+     "bucket": "creator",
+     "type": "Creator",
+     "views": 10,
+     "watch_hours": 10.2,
+     "avg_min": 61.4
+    },
+    {
+     "id": 4394717,
+     "title": "don't trust silicon valley about the apocalypse",
+     "full_title": "don't trust silicon valley about the apocalypse | Michael Burns",
+     "show": "Michael Burns",
+     "bucket": "creator",
+     "type": "Creator",
+     "views": 47,
+     "watch_hours": 10.0,
+     "avg_min": 12.8
+    },
+    {
+     "id": 4414676,
+     "title": "Wild America S1 E1: All-American Animals",
+     "full_title": "Wild America S1 E1: All-American Animals",
+     "show": "Marty Stouffer's Wild America",
+     "bucket": "other",
+     "type": "Series",
+     "views": 39,
+     "watch_hours": 9.9,
+     "avg_min": 15.2
+    },
+    {
+     "id": 4418071,
+     "title": "It Happened on Fifth Avenue",
+     "full_title": "It Happened on Fifth Avenue",
+     "show": "It Happened on Fifth Avenue",
+     "bucket": "other",
+     "type": "Film",
+     "views": 13,
+     "watch_hours": 9.8,
+     "avg_min": 45.4
+    },
+    {
+     "id": 4393983,
+     "title": "Why Democrats Refuse to Say \"Capitalism\"",
+     "full_title": "Why Democrats Refuse to Say \"Capitalism\" | NonCompete",
+     "show": "NonCompete",
+     "bucket": "creator",
+     "type": "Creator",
+     "views": 23,
+     "watch_hours": 9.6,
+     "avg_min": 25.0
+    },
+    {
+     "id": 2577634,
+     "title": "Ep1: 2000",
+     "full_title": "Ep1: 2000 | Miss Me Yet",
+     "show": "Miss Me Yet",
+     "bucket": "other",
+     "type": "Means Original",
+     "views": 69,
+     "watch_hours": 9.6,
+     "avg_min": 8.3
+    },
+    {
+     "id": 4313635,
+     "title": "You Are Living Under Mr Burns",
+     "full_title": "You Are Living Under Mr Burns | Unlearning Economics",
+     "show": "Unlearning Economics",
+     "bucket": "creator",
+     "type": "Creator",
+     "views": 21,
+     "watch_hours": 9.3,
+     "avg_min": 26.7
+    },
+    {
+     "id": 4396266,
+     "title": "Tech Bros Don't Understand Sci-Fi",
+     "full_title": "Tech Bros Don't Understand Sci-Fi | Second Thought",
+     "show": "Second Thought",
+     "bucket": "creator",
+     "type": "Creator",
+     "views": 43,
+     "watch_hours": 9.2,
+     "avg_min": 12.8
+    },
+    {
+     "id": 4412529,
+     "title": "Philosophy in Minecraft: Dialectics vs. Metaphysics!",
+     "full_title": "Philosophy in Minecraft: Dialectics vs. Metaphysics! | NonCompete",
+     "show": "NonCompete",
+     "bucket": "creator",
+     "type": "Creator",
+     "views": 33,
+     "watch_hours": 9.0,
+     "avg_min": 16.4
+    },
+    {
+     "id": 3550627,
+     "title": "Cane Fire",
+     "full_title": "Cane Fire",
+     "show": "Cane Fire",
+     "bucket": "other",
+     "type": "Film",
+     "views": 17,
+     "watch_hours": 8.9,
+     "avg_min": 31.6
+    },
+    {
+     "id": 4286868,
+     "title": "Nomad: In the Footsteps of Bruce Chatwin",
+     "full_title": "Nomad: In the Footsteps of Bruce Chatwin",
+     "show": "Nomad: In the Footsteps of Bruce Chatwin",
+     "bucket": "other",
+     "type": "Film",
+     "views": 15,
+     "watch_hours": 8.8,
+     "avg_min": 35.4
+    },
+    {
+     "id": 1152341,
+     "title": "Ep1: Make Your Own Propaganda",
+     "full_title": "Ep1: Make Your Own Propaganda | Seize The Memes",
+     "show": "Seize The Memes",
+     "bucket": "other",
+     "type": "Means Original",
+     "views": 62,
+     "watch_hours": 8.8,
+     "avg_min": 8.5
+    },
+    {
+     "id": 4367429,
+     "title": "Autopsy Report: Lenin - Bonus Episode 19 UNLOCKED",
+     "full_title": "Autopsy Report: Lenin - Bonus Episode 19 UNLOCKED | The Deprogram",
+     "show": "The Deprogram",
+     "bucket": "creator",
+     "type": "Creator",
+     "views": 10,
+     "watch_hours": 8.7,
+     "avg_min": 52.1
+    },
+    {
+     "id": 4376905,
+     "title": "Why are they trying to make you hate disabled people?",
+     "full_title": "Why are they trying to make you hate disabled people? | revolutionaryth0t",
+     "show": "revolutionaryth0t",
+     "bucket": "creator",
+     "type": "Creator",
+     "views": 21,
+     "watch_hours": 8.6,
+     "avg_min": 24.5
+    },
+    {
+     "id": 4286847,
+     "title": "Finding Fidel",
+     "full_title": "Finding Fidel",
+     "show": "Finding Fidel",
+     "bucket": "other",
+     "type": "Film",
+     "views": 11,
+     "watch_hours": 8.6,
+     "avg_min": 46.7
+    },
+    {
+     "id": 4423025,
+     "title": "Obsession of the Dead: Is a Ghost Ruining Your Love Life? - Vietnamese Ghost Lore!",
+     "full_title": "Obsession of the Dead: Is a Ghost Ruining Your Love Life? - Vietnamese Ghost Lore! | Luna Oi!",
+     "show": "Luna Oi!",
+     "bucket": "creator",
+     "type": "Creator",
+     "views": 62,
+     "watch_hours": 8.6,
+     "avg_min": 8.3
+    },
+    {
+     "id": 4416429,
+     "title": "MMN Daily · October 28, 2026",
+     "full_title": "October 28, 2026 | MMN Daily",
+     "show": "Means Morning News",
+     "bucket": "mmn",
+     "type": "Means Original",
+     "views": 47,
+     "watch_hours": 8.5,
+     "avg_min": 10.8
+    },
+    {
+     "id": 4286844,
+     "title": "Disaster Capitalism",
+     "full_title": "Disaster Capitalism",
+     "show": "Disaster Capitalism",
+     "bucket": "other",
+     "type": "Film",
+     "views": 16,
+     "watch_hours": 8.4,
+     "avg_min": 31.4
+    },
+    {
+     "id": 4355385,
+     "title": "Zedé",
+     "full_title": "Zedé | By Any Means",
+     "show": "By Any Means",
+     "bucket": "other",
+     "type": "Means Original",
+     "views": 17,
+     "watch_hours": 8.3,
+     "avg_min": 29.5
+    },
+    {
+     "id": 300422,
+     "title": "Radicalized",
+     "full_title": "Radicalized",
+     "show": "Radicalized",
+     "bucket": "other",
+     "type": "Film",
+     "views": 13,
+     "watch_hours": 8.3,
+     "avg_min": 38.2
+    },
+    {
+     "id": 4310574,
+     "title": "The Origins of Marxist Philosophy - Marxist Theory 101",
+     "full_title": "The Origins of Marxist Philosophy - Marxist Theory 101 | Luna Oi!",
+     "show": "Luna Oi!",
+     "bucket": "creator",
+     "type": "Creator",
+     "views": 28,
+     "watch_hours": 8.2,
+     "avg_min": 17.6
+    },
+    {
+     "id": 4313615,
+     "title": "Thomas Sowell is an Anti-Intellectual (Trailer)",
+     "full_title": "Thomas Sowell is an Anti-Intellectual (Trailer) | Unlearning Economics",
+     "show": "Unlearning Economics",
+     "bucket": "creator",
+     "type": "Creator",
+     "views": 14,
+     "watch_hours": 8.2,
+     "avg_min": 35.2
+    },
+    {
+     "id": 4367978,
+     "title": "Night of the Living Dead",
+     "full_title": "Night of the Living Dead",
+     "show": "Night of the Living Dead",
+     "bucket": "other",
+     "type": "Film",
+     "views": 12,
+     "watch_hours": 8.2,
+     "avg_min": 40.9
+    },
+    {
+     "id": 4070401,
+     "title": "Types of Marxism Explained (The Far-Left Iceberg)",
+     "full_title": "Types of Marxism Explained (The Far-Left Iceberg) | 1Dime",
+     "show": "1Dime",
+     "bucket": "creator",
+     "type": "Creator",
+     "views": 7,
+     "watch_hours": 8.2,
+     "avg_min": 70.1
+    },
+    {
+     "id": 4286877,
+     "title": "Devil Put the Coal in the Ground",
+     "full_title": "Devil Put the Coal in the Ground",
+     "show": "Devil Put the Coal in the Ground",
+     "bucket": "other",
+     "type": "Film",
+     "views": 14,
+     "watch_hours": 8.1,
+     "avg_min": 34.8
+    },
+    {
+     "id": 3157703,
+     "title": "Tantura (English CC)",
+     "full_title": "Tantura (English CC)",
+     "show": "Tantura (English CC)",
+     "bucket": "other",
+     "type": "Film",
+     "views": 10,
+     "watch_hours": 8.1,
+     "avg_min": 48.7
+    },
+    {
+     "id": 3654899,
+     "title": "Sam Sacks Explains The News",
+     "full_title": "Sam Sacks Explains The News | TVLR",
+     "show": "The Valley Labor Report",
+     "bucket": "creator",
+     "type": "Creator",
+     "views": 22,
+     "watch_hours": 8.1,
+     "avg_min": 22.1
+    },
+    {
+     "id": 2577643,
+     "title": "Ep10: Epilogue",
+     "full_title": "Ep10: Epilogue | Miss Me Yet",
+     "show": "Miss Me Yet",
+     "bucket": "other",
+     "type": "Means Original",
+     "views": 14,
+     "watch_hours": 8.1,
+     "avg_min": 34.6
+    },
+    {
+     "id": 4404511,
+     "title": "Second Thought After Dark: Inequality",
+     "full_title": "Second Thought After Dark: Inequality | Second Thought",
+     "show": "Second Thought",
+     "bucket": "creator",
+     "type": "Creator",
+     "views": 45,
+     "watch_hours": 8.0,
+     "avg_min": 10.7
+    },
+    {
+     "id": 3894343,
+     "title": "Episode 2: The Wealth of Nations: A New Gospel?",
+     "full_title": "Episode 2: The Wealth of Nations: A New Gospel?",
+     "show": "CAPITALISM (6-part series)",
+     "bucket": "other",
+     "type": "Series",
+     "views": 11,
+     "watch_hours": 7.9,
+     "avg_min": 43.1
+    },
+    {
+     "id": 4286850,
+     "title": "Hawaii: The Stolen Paradise",
+     "full_title": "Hawaii: The Stolen Paradise",
+     "show": "Hawaii: The Stolen Paradise",
+     "bucket": "other",
+     "type": "Film",
+     "views": 11,
+     "watch_hours": 7.9,
+     "avg_min": 43.0
+    }
+   ],
+   "buckets": {
+    "creator": {
+     "count": 47,
+     "views": 4211,
+     "watch_hours": 1443.7,
+     "by_type": {
+      "Creator": {
+       "views": 4211,
+       "watch_hours": 1443.7,
+       "count": 47
+      }
+     }
+    },
+    "other": {
+     "count": 36,
+     "views": 1404,
+     "watch_hours": 619.3,
+     "by_type": {
+      "Means Original": {
+       "views": 437,
+       "watch_hours": 185.1,
+       "count": 7
+      },
+      "Film": {
+       "views": 872,
+       "watch_hours": 404.4,
+       "count": 26
+      },
+      "Series": {
+       "views": 95,
+       "watch_hours": 29.8,
+       "count": 3
+      }
+     }
+    },
+    "mmn": {
+     "count": 17,
+     "views": 5389,
+     "watch_hours": 1314.7,
+     "by_type": {
+      "Means Original": {
+       "views": 5389,
+       "watch_hours": 1314.7,
+       "count": 17
+      }
+     }
+    }
+   },
+   "shows": {
+    "creator": [
+     {
+      "show": "Unlearning Economics",
+      "type": "Creator",
+      "views": 541,
+      "watch_hours": 339.8,
+      "videos": 6
+     },
+     {
+      "show": "Second Thought",
+      "type": "Creator",
+      "views": 1056,
+      "watch_hours": 241.5,
+      "videos": 6
+     },
+     {
+      "show": "The Deprogram",
+      "type": "Creator",
+      "views": 438,
+      "watch_hours": 214.9,
+      "videos": 8
+     },
+     {
+      "show": "NonCompete",
+      "type": "Creator",
+      "views": 367,
+      "watch_hours": 176.9,
+      "videos": 4
+     },
+     {
+      "show": "Our Changing Climate",
+      "type": "Creator",
+      "views": 347,
+      "watch_hours": 64.0,
+      "videos": 3
+     },
+     {
+      "show": "Positive Leftist News",
+      "type": "Creator",
+      "views": 202,
+      "watch_hours": 54.7,
+      "videos": 1
+     },
+     {
+      "show": "The Marxist Project",
+      "type": "Creator",
+      "views": 179,
+      "watch_hours": 52.7,
+      "videos": 2
+     },
+     {
+      "show": "Hakim",
+      "type": "Creator",
+      "views": 262,
+      "watch_hours": 48.8,
+      "videos": 2
+     },
+     {
+      "show": "Prince Shakur",
+      "type": "Creator",
+      "views": 185,
+      "watch_hours": 45.5,
+      "videos": 2
+     },
+     {
+      "show": "Michael Burns",
+      "type": "Creator",
+      "views": 150,
+      "watch_hours": 44.7,
+      "videos": 2
+     },
+     {
+      "show": "Luna Oi!",
+      "type": "Creator",
+      "views": 184,
+      "watch_hours": 41.2,
+      "videos": 3
+     },
+     {
+      "show": "Meeka le Fay",
+      "type": "Creator",
+      "views": 120,
+      "watch_hours": 30.9,
+      "videos": 1
+     },
+     {
+      "show": "The Valley Labor Report",
+      "type": "Creator",
+      "views": 47,
+      "watch_hours": 28.2,
+      "videos": 2
+     },
+     {
+      "show": "1Dime",
+      "type": "Creator",
+      "views": 28,
+      "watch_hours": 25.8,
+      "videos": 2
+     },
+     {
+      "show": "revolutionaryth0t",
+      "type": "Creator",
+      "views": 80,
+      "watch_hours": 21.5,
+      "videos": 2
+     },
+     {
+      "show": "Moss Planet",
+      "type": "Creator",
+      "views": 25,
+      "watch_hours": 12.6,
+      "videos": 1
+     }
+    ],
+    "other": [
+     {
+      "show": "By Any Means",
+      "type": "Means Original",
+      "views": 270,
+      "watch_hours": 148.1,
+      "videos": 3
+     },
+     {
+      "show": "Cuba After Castro: The Island in the Crosshairs",
+      "type": "Film",
+      "views": 103,
+      "watch_hours": 57.0,
+      "videos": 1
+     },
+     {
+      "show": "Leviathan",
+      "type": "Film",
+      "views": 117,
+      "watch_hours": 27.0,
+      "videos": 1
+     },
+     {
+      "show": "UNION",
+      "type": "Film",
+      "views": 31,
+      "watch_hours": 26.3,
+      "videos": 1
+     },
+     {
+      "show": "My Man Godfrey",
+      "type": "Film",
+      "views": 36,
+      "watch_hours": 21.6,
+      "videos": 1
+     },
+     {
+      "show": "CAPITALISM (6-part series)",
+      "type": "Series",
+      "views": 56,
+      "watch_hours": 19.9,
+      "videos": 2
+     },
+     {
+      "show": "Worlds of Ursula K. Le Guin",
+      "type": "Film",
+      "views": 43,
+      "watch_hours": 18.7,
+      "videos": 1
+     },
+     {
+      "show": "The Chinese Connection",
+      "type": "Film",
+      "views": 51,
+      "watch_hours": 18.1,
+      "videos": 1
+     },
+     {
+      "show": "Miss Me Yet",
+      "type": "Means Original",
+      "views": 83,
+      "watch_hours": 17.7,
+      "videos": 2
+     },
+     {
+      "show": "(English CC) Red Army / P.F.L.P: Declaration of World War",
+      "type": "Film",
+      "views": 71,
+      "watch_hours": 17.5,
+      "videos": 1
+     },
+     {
+      "show": "Salt of the Earth",
+      "type": "Film",
+      "views": 28,
+      "watch_hours": 17.4,
+      "videos": 1
+     },
+     {
+      "show": "Revolution of the Heart: The Dorothy Day Story",
+      "type": "Film",
+      "views": 30,
+      "watch_hours": 17.3,
+      "videos": 1
+     },
+     {
+      "show": "Revolution Selfie: The Red Battalion",
+      "type": "Film",
+      "views": 22,
+      "watch_hours": 17.1,
+      "videos": 1
+     },
+     {
+      "show": "The Little Shop of Horrors",
+      "type": "Film",
+      "views": 57,
+      "watch_hours": 15.7,
+      "videos": 1
+     },
+     {
+      "show": "Gaza Fights for Freedom",
+      "type": "Film",
+      "views": 43,
+      "watch_hours": 14.8,
+      "videos": 1
+     },
+     {
+      "show": "The Hobbit",
+      "type": "Film",
+      "views": 33,
+      "watch_hours": 14.7,
+      "videos": 1
+     },
+     {
+      "show": "Charade",
+      "type": "Film",
+      "views": 18,
+      "watch_hours": 12.4,
+      "videos": 1
+     },
+     {
+      "show": "The Brother from Another Planet",
+      "type": "Film",
+      "views": 31,
+      "watch_hours": 12.0,
+      "videos": 1
+     },
+     {
+      "show": "The Cocoanuts",
+      "type": "Film",
+      "views": 26,
+      "watch_hours": 11.7,
+      "videos": 1
+     },
+     {
+      "show": "Means TV Specials",
+      "type": "Means Original",
+      "views": 22,
+      "watch_hours": 10.5,
+      "videos": 1
+     },
+     {
+      "show": "Marty Stouffer's Wild America",
+      "type": "Series",
+      "views": 39,
+      "watch_hours": 9.9,
+      "videos": 1
+     },
+     {
+      "show": "It Happened on Fifth Avenue",
+      "type": "Film",
+      "views": 13,
+      "watch_hours": 9.8,
+      "videos": 1
+     },
+     {
+      "show": "Cane Fire",
+      "type": "Film",
+      "views": 17,
+      "watch_hours": 8.9,
+      "videos": 1
+     },
+     {
+      "show": "Nomad: In the Footsteps of Bruce Chatwin",
+      "type": "Film",
+      "views": 15,
+      "watch_hours": 8.8,
+      "videos": 1
+     },
+     {
+      "show": "Seize The Memes",
+      "type": "Means Original",
+      "views": 62,
+      "watch_hours": 8.8,
+      "videos": 1
+     },
+     {
+      "show": "Finding Fidel",
+      "type": "Film",
+      "views": 11,
+      "watch_hours": 8.6,
+      "videos": 1
+     },
+     {
+      "show": "Disaster Capitalism",
+      "type": "Film",
+      "views": 16,
+      "watch_hours": 8.4,
+      "videos": 1
+     },
+     {
+      "show": "Radicalized",
+      "type": "Film",
+      "views": 13,
+      "watch_hours": 8.3,
+      "videos": 1
+     },
+     {
+      "show": "Night of the Living Dead",
+      "type": "Film",
+      "views": 12,
+      "watch_hours": 8.2,
+      "videos": 1
+     },
+     {
+      "show": "Devil Put the Coal in the Ground",
+      "type": "Film",
+      "views": 14,
+      "watch_hours": 8.1,
+      "videos": 1
+     },
+     {
+      "show": "Tantura (English CC)",
+      "type": "Film",
+      "views": 10,
+      "watch_hours": 8.1,
+      "videos": 1
+     },
+     {
+      "show": "Hawaii: The Stolen Paradise",
+      "type": "Film",
+      "views": 11,
+      "watch_hours": 7.9,
+      "videos": 1
+     }
+    ],
+    "mmn": [
+     {
+      "show": "Means Morning News",
+      "type": "Means Original",
+      "views": 5389,
+      "watch_hours": 1314.7,
+      "videos": 17
+     }
+    ]
+   },
+   "top50": {
+    "creator": 1190.0,
+    "other": 360.7,
+    "mmn": 1306.2
+   }
+  },
+  "7d": {
+   "days": 7,
+   "items": [
+    {
+     "id": 4454021,
+     "title": "MMN Daily · November 24, 2026",
+     "full_title": "November 24, 2026 | MMN Daily",
+     "show": "Means Morning News",
+     "bucket": "mmn",
+     "type": "Means Original",
+     "views": 352,
+     "watch_hours": 89.4,
+     "avg_min": 15.2
+    },
+    {
+     "id": 4455528,
+     "title": "MMN Daily · November 25, 2026",
+     "full_title": "November 25, 2026 | MMN Daily",
+     "show": "Means Morning News",
+     "bucket": "mmn",
+     "type": "Means Original",
+     "views": 325,
+     "watch_hours": 70.0,
+     "avg_min": 12.9
+    },
+    {
+     "id": 4454160,
+     "title": "Enshittification.",
+     "full_title": "Enshittification. | Second Thought",
+     "show": "Second Thought",
+     "bucket": "creator",
+     "type": "Creator",
+     "views": 274,
+     "watch_hours": 61.8,
+     "avg_min": 13.5
+    },
+    {
+     "id": 4455267,
+     "title": "The Labour Theory of Value on Trial",
+     "full_title": "The Labour Theory of Value on Trial | Unlearning Economics",
+     "show": "Unlearning Economics",
+     "bucket": "creator",
+     "type": "Creator",
+     "views": 181,
+     "watch_hours": 61.6,
+     "avg_min": 20.4
+    },
+    {
+     "id": 4454278,
+     "title": "@iheartunions",
+     "full_title": "@iheartunions | By Any Means",
+     "show": "By Any Means",
+     "bucket": "other",
+     "type": "Means Original",
+     "views": 74,
+     "watch_hours": 42.5,
+     "avg_min": 34.4
+    },
+    {
+     "id": 4450952,
+     "title": "Everything is Chipotle Now",
+     "full_title": "Everything is Chipotle Now | Michael Burns",
+     "show": "Michael Burns",
+     "bucket": "creator",
+     "type": "Creator",
+     "views": 103,
+     "watch_hours": 34.7,
+     "avg_min": 20.2
+    },
+    {
+     "id": 4451470,
+     "title": "Why Tech Billionaires Want to Kill the Personal Computer",
+     "full_title": "Why Tech Billionaires Want to Kill the Personal Computer | NonCompete",
+     "show": "NonCompete",
+     "bucket": "creator",
+     "type": "Creator",
+     "views": 77,
+     "watch_hours": 33.9,
+     "avg_min": 26.4
+    },
+    {
+     "id": 4452472,
+     "title": "Vladimir Lenin's Early Contributions to Marxism - Marxist Theory 101",
+     "full_title": "Vladimir Lenin's Early Contributions to Marxism - Marxist Theory 101 | Luna Oi!",
+     "show": "Luna Oi!",
+     "bucket": "creator",
+     "type": "Creator",
+     "views": 94,
+     "watch_hours": 24.4,
+     "avg_min": 15.6
+    },
+    {
+     "id": 4447943,
+     "title": "MMN Daily · November 20, 2026",
+     "full_title": "November 20, 2026 | MMN Daily",
+     "show": "Means Morning News",
+     "bucket": "mmn",
+     "type": "Means Original",
+     "views": 123,
+     "watch_hours": 23.5,
+     "avg_min": 11.5
+    },
+    {
+     "id": 4452110,
+     "title": "TIME FOR CHANGE: Why the IAM Union Supports Chris Van Hollen for Majority Leader",
+     "full_title": "TIME FOR CHANGE: Why the IAM Union Supports Chris Van Hollen for Majority Leader | TVLR",
+     "show": "The Valley Labor Report",
+     "bucket": "creator",
+     "type": "Creator",
+     "views": 25,
+     "watch_hours": 20.1,
+     "avg_min": 48.2
+    },
+    {
+     "id": 4427254,
+     "title": "The Economics of Anti-Intellectualism",
+     "full_title": "The Economics of Anti-Intellectualism | Unlearning Economics",
+     "show": "Unlearning Economics",
+     "bucket": "creator",
+     "type": "Creator",
+     "views": 28,
+     "watch_hours": 18.1,
+     "avg_min": 38.7
+    },
+    {
+     "id": 4446822,
+     "title": "\"Human Waves\" and the Myth of the Eastern Horde",
+     "full_title": "\"Human Waves\" and the Myth of the Eastern Horde | The Marxist Project",
+     "show": "The Marxist Project",
+     "bucket": "creator",
+     "type": "Creator",
+     "views": 63,
+     "watch_hours": 17.6,
+     "avg_min": 16.8
+    },
+    {
+     "id": 4246772,
+     "title": "Cuba After Castro: The Island in the Crosshairs",
+     "full_title": "Cuba After Castro: The Island in the Crosshairs",
+     "show": "Cuba After Castro: The Island in the Crosshairs",
+     "bucket": "other",
+     "type": "Film",
+     "views": 31,
+     "watch_hours": 17.6,
+     "avg_min": 34.1
+    },
+    {
+     "id": 4446111,
+     "title": "MMN Daily · November 19, 2026",
+     "full_title": "November 19, 2026 | MMN Daily",
+     "show": "Means Morning News",
+     "bucket": "mmn",
+     "type": "Means Original",
+     "views": 79,
+     "watch_hours": 17.2,
+     "avg_min": 13.1
+    },
+    {
+     "id": 4325978,
+     "title": "The $100,000,000 War for the Environment (FULL SERIES)",
+     "full_title": "The $100,000,000 War for the Environment (FULL SERIES) | Our Changing Climate",
+     "show": "Our Changing Climate",
+     "bucket": "creator",
+     "type": "Creator",
+     "views": 17,
+     "watch_hours": 11.0,
+     "avg_min": 38.7
+    },
+    {
+     "id": 4451471,
+     "title": "Sunrise on The Reaping & The \"Failed\" Revolution [spoilers]",
+     "full_title": "Sunrise on The Reaping & The \"Failed\" Revolution [spoilers] | Prince Shakur",
+     "show": "Prince Shakur",
+     "bucket": "creator",
+     "type": "Creator",
+     "views": 43,
+     "watch_hours": 10.6,
+     "avg_min": 14.8
+    },
+    {
+     "id": 4286890,
+     "title": "Leviathan",
+     "full_title": "Leviathan",
+     "show": "Leviathan",
+     "bucket": "other",
+     "type": "Film",
+     "views": 40,
+     "watch_hours": 10.0,
+     "avg_min": 15.0
+    },
+    {
+     "id": 4446820,
+     "title": "Why Does Modern Life Feel So Empty?",
+     "full_title": "Why Does Modern Life Feel So Empty? | Our Changing Climate",
+     "show": "Our Changing Climate",
+     "bucket": "creator",
+     "type": "Creator",
+     "views": 57,
+     "watch_hours": 9.4,
+     "avg_min": 9.9
+    },
+    {
+     "id": 4434300,
+     "title": "Yes, Ground News Is A Psyop",
+     "full_title": "Yes, Ground News Is A Psyop | Second Thought",
+     "show": "Second Thought",
+     "bucket": "creator",
+     "type": "Creator",
+     "views": 42,
+     "watch_hours": 9.2,
+     "avg_min": 13.2
+    },
+    {
+     "id": 4442571,
+     "title": "MMN Daily · November 17, 2026",
+     "full_title": "November 17, 2026 | MMN Daily",
+     "show": "Means Morning News",
+     "bucket": "mmn",
+     "type": "Means Original",
+     "views": 36,
+     "watch_hours": 8.3,
+     "avg_min": 13.9
+    },
+    {
+     "id": 4367975,
+     "title": "The Hobbit",
+     "full_title": "The Hobbit",
+     "show": "The Hobbit",
+     "bucket": "other",
+     "type": "Film",
+     "views": 13,
+     "watch_hours": 8.2,
+     "avg_min": 37.6
+    },
+    {
+     "id": 4444222,
+     "title": "MMN Daily · November 18, 2026",
+     "full_title": "November 18, 2026 | MMN Daily",
+     "show": "Means Morning News",
+     "bucket": "mmn",
+     "type": "Means Original",
+     "views": 39,
+     "watch_hours": 8.0,
+     "avg_min": 12.3
+    },
+    {
+     "id": 3882743,
+     "title": "UNION",
+     "full_title": "UNION",
+     "show": "UNION",
+     "bucket": "other",
+     "type": "Film",
+     "views": 9,
+     "watch_hours": 7.7,
+     "avg_min": 51.1
+    },
+    {
+     "id": 1776715,
+     "title": "Worlds of Ursula K. Le Guin",
+     "full_title": "Worlds of Ursula K. Le Guin",
+     "show": "Worlds of Ursula K. Le Guin",
+     "bucket": "other",
+     "type": "Film",
+     "views": 12,
+     "watch_hours": 6.8,
+     "avg_min": 33.9
+    },
+    {
+     "id": 4423057,
+     "title": "Dockworkers SHUT DOWN 113 ports in worldwide strike! Oct 2026",
+     "full_title": "Dockworkers SHUT DOWN 113 ports in worldwide strike! Oct 2026 | Positive Leftist News",
+     "show": "Positive Leftist News",
+     "bucket": "creator",
+     "type": "Creator",
+     "views": 32,
+     "watch_hours": 6.6,
+     "avg_min": 12.4
+    },
+    {
+     "id": 3914905,
+     "title": "PIZZAGATE: A Deep Dish (UNSLICED & UNCENSORED)",
+     "full_title": "PIZZAGATE: A Deep Dish (UNSLICED & UNCENSORED) | Chill Goblin",
+     "show": "Chill Goblin",
+     "bucket": "creator",
+     "type": "Creator",
+     "views": 6,
+     "watch_hours": 6.5,
+     "avg_min": 64.8
+    },
+    {
+     "id": 4448134,
+     "title": "The Monthly Review (Ft. Arun Kundnani) - Episode 260",
+     "full_title": "The Monthly Review (Ft. Arun Kundnani) - Episode 260 | The Deprogram",
+     "show": "The Deprogram",
+     "bucket": "creator",
+     "type": "Creator",
+     "views": 17,
+     "watch_hours": 5.3,
+     "avg_min": 18.6
+    },
+    {
+     "id": 4418071,
+     "title": "It Happened on Fifth Avenue",
+     "full_title": "It Happened on Fifth Avenue",
+     "show": "It Happened on Fifth Avenue",
+     "bucket": "other",
+     "type": "Film",
+     "views": 7,
+     "watch_hours": 5.2,
+     "avg_min": 44.5
+    },
+    {
+     "id": 4436930,
+     "title": "MMN Daily · November 13, 2026",
+     "full_title": "November 13, 2026 | MMN Daily",
+     "show": "Means Morning News",
+     "bucket": "mmn",
+     "type": "Means Original",
+     "views": 23,
+     "watch_hours": 5.1,
+     "avg_min": 13.4
+    },
+    {
+     "id": 4393989,
+     "title": "Neoliberalism is rotting your brain (and you're paying for it)",
+     "full_title": "Neoliberalism is rotting your brain (and you're paying for it) | revolutionaryth0t",
+     "show": "revolutionaryth0t",
+     "bucket": "creator",
+     "type": "Creator",
+     "views": 21,
+     "watch_hours": 5.1,
+     "avg_min": 14.5
+    },
+    {
+     "id": 4310574,
+     "title": "The Origins of Marxist Philosophy - Marxist Theory 101",
+     "full_title": "The Origins of Marxist Philosophy - Marxist Theory 101 | Luna Oi!",
+     "show": "Luna Oi!",
+     "bucket": "creator",
+     "type": "Creator",
+     "views": 18,
+     "watch_hours": 4.8,
+     "avg_min": 16.1
+    },
+    {
+     "id": 4446821,
+     "title": "The Economy After Capitalism | An Interview w/ INDEP",
+     "full_title": "The Economy After Capitalism | An Interview w/ INDEP | The Marxist Project",
+     "show": "The Marxist Project",
+     "bucket": "creator",
+     "type": "Creator",
+     "views": 21,
+     "watch_hours": 4.8,
+     "avg_min": 13.7
+    },
+    {
+     "id": 3086491,
+     "title": "(English CC) Red Army / P.F.L.P: Declaration of World War",
+     "full_title": "(English CC) Red Army / P.F.L.P: Declaration of World War",
+     "show": "(English CC) Red Army / P.F.L.P: Declaration of World War",
+     "bucket": "other",
+     "type": "Film",
+     "views": 19,
+     "watch_hours": 4.8,
+     "avg_min": 15.1
+    },
+    {
+     "id": 4418077,
+     "title": "Salt of the Earth",
+     "full_title": "Salt of the Earth",
+     "show": "Salt of the Earth",
+     "bucket": "other",
+     "type": "Film",
+     "views": 9,
+     "watch_hours": 4.7,
+     "avg_min": 31.4
+    },
+    {
+     "id": 4394717,
+     "title": "don't trust silicon valley about the apocalypse",
+     "full_title": "don't trust silicon valley about the apocalypse | Michael Burns",
+     "show": "Michael Burns",
+     "bucket": "creator",
+     "type": "Creator",
+     "views": 17,
+     "watch_hours": 4.6,
+     "avg_min": 16.2
+    },
+    {
+     "id": 4442694,
+     "title": "Christopher Hitchens was a terrible human being",
+     "full_title": "Christopher Hitchens was a terrible human being | Hakim",
+     "show": "Hakim",
+     "bucket": "creator",
+     "type": "Creator",
+     "views": 24,
+     "watch_hours": 4.5,
+     "avg_min": 11.3
+    },
+    {
+     "id": 4419229,
+     "title": "A.I. is a Weapon",
+     "full_title": "A.I. is a Weapon | By Any Means",
+     "show": "By Any Means",
+     "bucket": "other",
+     "type": "Means Original",
+     "views": 11,
+     "watch_hours": 4.4,
+     "avg_min": 24.1
+    },
+    {
+     "id": 4418066,
+     "title": "Charade",
+     "full_title": "Charade",
+     "show": "Charade",
+     "bucket": "other",
+     "type": "Film",
+     "views": 3,
+     "watch_hours": 4.4,
+     "avg_min": 88.2
+    },
+    {
+     "id": 3686574,
+     "title": "Thomas Sowell Is Worse Than I Thought",
+     "full_title": "Thomas Sowell Is Worse Than I Thought | Unlearning Economics",
+     "show": "Unlearning Economics",
+     "bucket": "creator",
+     "type": "Creator",
+     "views": 2,
+     "watch_hours": 4.4,
+     "avg_min": 131.9
+    },
+    {
+     "id": 302806,
+     "title": "Gaza Fights for Freedom",
+     "full_title": "Gaza Fights for Freedom",
+     "show": "Gaza Fights for Freedom",
+     "bucket": "other",
+     "type": "Film",
+     "views": 16,
+     "watch_hours": 4.4,
+     "avg_min": 16.4
+    },
+    {
+     "id": 4429462,
+     "title": "A No-Nonsense Guide to the Liberal Counter-Coup Unfolding All Around You",
+     "full_title": "A No-Nonsense Guide to the Liberal Counter-Coup Unfolding All Around You | NonCompete",
+     "show": "NonCompete",
+     "bucket": "creator",
+     "type": "Creator",
+     "views": 7,
+     "watch_hours": 4.2,
+     "avg_min": 36.2
+    },
+    {
+     "id": 3894495,
+     "title": "Episode 1: Adam Smith, The Birth of the Free Market",
+     "full_title": "Episode 1: Adam Smith, The Birth of the Free Market",
+     "show": "CAPITALISM (6-part series)",
+     "bucket": "other",
+     "type": "Series",
+     "views": 17,
+     "watch_hours": 4.1,
+     "avg_min": 14.6
+    },
+    {
+     "id": 4404609,
+     "title": "Second Thought After Dark: Tech Bro Futurism",
+     "full_title": "Second Thought After Dark: Tech Bro Futurism | Second Thought",
+     "show": "Second Thought",
+     "bucket": "creator",
+     "type": "Creator",
+     "views": 24,
+     "watch_hours": 4.1,
+     "avg_min": 10.2
+    },
+    {
+     "id": 1152341,
+     "title": "Ep1: Make Your Own Propaganda",
+     "full_title": "Ep1: Make Your Own Propaganda | Seize The Memes",
+     "show": "Seize The Memes",
+     "bucket": "other",
+     "type": "Means Original",
+     "views": 23,
+     "watch_hours": 4.0,
+     "avg_min": 10.5
+    },
+    {
+     "id": 4313635,
+     "title": "You Are Living Under Mr Burns",
+     "full_title": "You Are Living Under Mr Burns | Unlearning Economics",
+     "show": "Unlearning Economics",
+     "bucket": "creator",
+     "type": "Creator",
+     "views": 8,
+     "watch_hours": 4.0,
+     "avg_min": 29.7
+    },
+    {
+     "id": 4446819,
+     "title": "The Monster El Niño About to Cause Global Catastrophe",
+     "full_title": "The Monster El Niño About to Cause Global Catastrophe | Our Changing Climate",
+     "show": "Our Changing Climate",
+     "bucket": "creator",
+     "type": "Creator",
+     "views": 57,
+     "watch_hours": 3.9,
+     "avg_min": 4.1
+    },
+    {
+     "id": 4212580,
+     "title": "Why is the Whole Economy Just Coffee Shops?",
+     "full_title": "Why is the Whole Economy Just Coffee Shops? | Unlearning Economics",
+     "show": "Unlearning Economics",
+     "bucket": "creator",
+     "type": "Creator",
+     "views": 5,
+     "watch_hours": 3.9,
+     "avg_min": 46.5
+    },
+    {
+     "id": 4414676,
+     "title": "Wild America S1 E1: All-American Animals",
+     "full_title": "Wild America S1 E1: All-American Animals",
+     "show": "Marty Stouffer's Wild America",
+     "bucket": "other",
+     "type": "Series",
+     "views": 15,
+     "watch_hours": 3.8,
+     "avg_min": 15.2
+    },
+    {
+     "id": 3461406,
+     "title": "Florence, Arizona",
+     "full_title": "Florence, Arizona",
+     "show": "Florence, Arizona",
+     "bucket": "other",
+     "type": "Film",
+     "views": 3,
+     "watch_hours": 3.8,
+     "avg_min": 76.0
+    },
+    {
+     "id": 4418084,
+     "title": "The Little Shop of Horrors",
+     "full_title": "The Little Shop of Horrors",
+     "show": "The Little Shop of Horrors",
+     "bucket": "other",
+     "type": "Film",
+     "views": 18,
+     "watch_hours": 3.8,
+     "avg_min": 12.7
+    },
+    {
+     "id": 4418075,
+     "title": "Revolution of the Heart: The Dorothy Day Story",
+     "full_title": "Revolution of the Heart: The Dorothy Day Story",
+     "show": "Revolution of the Heart: The Dorothy Day Story",
+     "bucket": "other",
+     "type": "Film",
+     "views": 7,
+     "watch_hours": 3.8,
+     "avg_min": 32.5
+    },
+    {
+     "id": 4418083,
+     "title": "The Cocoanuts",
+     "full_title": "The Cocoanuts",
+     "show": "The Cocoanuts",
+     "bucket": "other",
+     "type": "Film",
+     "views": 11,
+     "watch_hours": 3.7,
+     "avg_min": 20.4
+    },
+    {
+     "id": 4365698,
+     "title": "The $100,000,000 War for the Environment (Charlie's Commentary)",
+     "full_title": "The $100,000,000 War for the Environment (Charlie's Commentary) | Our Changing Climates",
+     "show": "Our Changing Climate",
+     "bucket": "creator",
+     "type": "Creator",
+     "views": 4,
+     "watch_hours": 3.7,
+     "avg_min": 55.9
+    },
+    {
+     "id": 2082426,
+     "title": "Revolution Selfie: The Red Battalion",
+     "full_title": "Revolution Selfie: The Red Battalion",
+     "show": "Revolution Selfie: The Red Battalion",
+     "bucket": "other",
+     "type": "Film",
+     "views": 5,
+     "watch_hours": 3.7,
+     "avg_min": 44.6
+    },
+    {
+     "id": 4418078,
+     "title": "Santa Claus Conquers the Martians",
+     "full_title": "Santa Claus Conquers the Martians",
+     "show": "Santa Claus Conquers the Martians",
+     "bucket": "other",
+     "type": "Film",
+     "views": 13,
+     "watch_hours": 3.6,
+     "avg_min": 16.8
+    },
+    {
+     "id": 4286868,
+     "title": "Nomad: In the Footsteps of Bruce Chatwin",
+     "full_title": "Nomad: In the Footsteps of Bruce Chatwin",
+     "show": "Nomad: In the Footsteps of Bruce Chatwin",
+     "bucket": "other",
+     "type": "Film",
+     "views": 5,
+     "watch_hours": 3.5,
+     "avg_min": 42.4
+    },
+    {
+     "id": 4418082,
+     "title": "The Chinese Connection",
+     "full_title": "The Chinese Connection",
+     "show": "The Chinese Connection",
+     "bucket": "other",
+     "type": "Film",
+     "views": 13,
+     "watch_hours": 3.5,
+     "avg_min": 16.2
+    },
+    {
+     "id": 4435110,
+     "title": "MMN Daily · November 12, 2026",
+     "full_title": "November 12, 2026 | MMN Daily",
+     "show": "Means Morning News",
+     "bucket": "mmn",
+     "type": "Means Original",
+     "views": 14,
+     "watch_hours": 3.5,
+     "avg_min": 14.9
+    },
+    {
+     "id": 4358164,
+     "title": "Existentialism, Socialism, Buddhism and The Modern Revolutionary Spirit (Ft. RevLeft) - Episode 252",
+     "full_title": "Existentialism, Socialism, Buddhism and The Modern Revolutionary Spirit (Ft. RevLeft) - Episode 252 | The Deprogram",
+     "show": "The Deprogram",
+     "bucket": "creator",
+     "type": "Creator",
+     "views": 4,
+     "watch_hours": 3.3,
+     "avg_min": 50.0
+    },
+    {
+     "id": 4435550,
+     "title": "Japan's First Feminists Were More Radical Than You Think",
+     "full_title": "Japan's First Feminists Were More Radical Than You Think | Meeka le Fay",
+     "show": "Meeka le Fay",
+     "bucket": "creator",
+     "type": "Creator",
+     "views": 18,
+     "watch_hours": 3.3,
+     "avg_min": 11.0
+    },
+    {
+     "id": 4344643,
+     "title": "Battle Of Blaire Mountain - Episode 251",
+     "full_title": "Battle Of Blaire Mountain - Episode 251 | The Deprogram",
+     "show": "The Deprogram",
+     "bucket": "creator",
+     "type": "Creator",
+     "views": 4,
+     "watch_hours": 3.3,
+     "avg_min": 49.4
+    },
+    {
+     "id": 4418321,
+     "title": "You're Paying For This",
+     "full_title": "You're Paying For This | Second Thought",
+     "show": "Second Thought",
+     "bucket": "creator",
+     "type": "Creator",
+     "views": 15,
+     "watch_hours": 3.3,
+     "avg_min": 13.1
+    },
+    {
+     "id": 4418073,
+     "title": "My Man Godfrey",
+     "full_title": "My Man Godfrey",
+     "show": "My Man Godfrey",
+     "bucket": "other",
+     "type": "Film",
+     "views": 3,
+     "watch_hours": 3.2,
+     "avg_min": 64.6
+    },
+    {
+     "id": 3592903,
+     "title": "Suppression of the Left - EP 175",
+     "full_title": "Suppression of the Left - EP 175 | The Deprogram",
+     "show": "The Deprogram",
+     "bucket": "creator",
+     "type": "Creator",
+     "views": 2,
+     "watch_hours": 3.2,
+     "avg_min": 95.8
+    },
+    {
+     "id": 1097143,
+     "title": "Sarah Vaccine",
+     "full_title": "Sarah Vaccine",
+     "show": "Sarah Vaccine",
+     "bucket": "other",
+     "type": "Film",
+     "views": 58,
+     "watch_hours": 3.2,
+     "avg_min": 3.3
+    },
+    {
+     "id": 3592904,
+     "title": "The Deprogram Needs YOU - EP 168",
+     "full_title": "The Deprogram Needs YOU - EP 168 | The Deprogram",
+     "show": "The Deprogram",
+     "bucket": "creator",
+     "type": "Creator",
+     "views": 2,
+     "watch_hours": 3.1,
+     "avg_min": 92.9
+    },
+    {
+     "id": 3894343,
+     "title": "Episode 2: The Wealth of Nations: A New Gospel?",
+     "full_title": "Episode 2: The Wealth of Nations: A New Gospel?",
+     "show": "CAPITALISM (6-part series)",
+     "bucket": "other",
+     "type": "Series",
+     "views": 5,
+     "watch_hours": 2.9,
+     "avg_min": 34.8
+    },
+    {
+     "id": 3982198,
+     "title": "Everything Was Already AI",
+     "full_title": "Everything Was Already AI | Unlearning Economics",
+     "show": "Unlearning Economics",
+     "bucket": "creator",
+     "type": "Creator",
+     "views": 2,
+     "watch_hours": 2.8,
+     "avg_min": 84.6
+    },
+    {
+     "id": 2577634,
+     "title": "Ep1: 2000",
+     "full_title": "Ep1: 2000 | Miss Me Yet",
+     "show": "Miss Me Yet",
+     "bucket": "other",
+     "type": "Means Original",
+     "views": 19,
+     "watch_hours": 2.8,
+     "avg_min": 8.8
+    },
+    {
+     "id": 4259016,
+     "title": "A Wealth Tax Won’t Work the Way You Think",
+     "full_title": "A Wealth Tax Won’t Work the Way You Think | Unlearning Economics",
+     "show": "Unlearning Economics",
+     "bucket": "creator",
+     "type": "Creator",
+     "views": 5,
+     "watch_hours": 2.7,
+     "avg_min": 32.8
+    },
+    {
+     "id": 2577635,
+     "title": "Ep2: 2001",
+     "full_title": "Ep2: 2001 | Miss Me Yet",
+     "show": "Miss Me Yet",
+     "bucket": "other",
+     "type": "Means Original",
+     "views": 9,
+     "watch_hours": 2.6,
+     "avg_min": 17.4
+    },
+    {
+     "id": 3270745,
+     "title": "The Marxist Lens: Ukraine's Nazi Problem",
+     "full_title": "The Marxist Lens: Ukraine's Nazi Problem | The Marxist Project",
+     "show": "The Marxist Project",
+     "bucket": "creator",
+     "type": "Creator",
+     "views": 9,
+     "watch_hours": 2.6,
+     "avg_min": 17.3
+    },
+    {
+     "id": 4286896,
+     "title": "Nocturama",
+     "full_title": "Nocturama",
+     "show": "Nocturama",
+     "bucket": "other",
+     "type": "Film",
+     "views": 2,
+     "watch_hours": 2.6,
+     "avg_min": 77.5
+    },
+    {
+     "id": 4418069,
+     "title": "His Girl Friday",
+     "full_title": "His Girl Friday",
+     "show": "His Girl Friday",
+     "bucket": "other",
+     "type": "Film",
+     "views": 2,
+     "watch_hours": 2.5,
+     "avg_min": 73.9
+    },
+    {
+     "id": 4286834,
+     "title": "Animal Farm",
+     "full_title": "Animal Farm",
+     "show": "Animal Farm",
+     "bucket": "other",
+     "type": "Film",
+     "views": 5,
+     "watch_hours": 2.5,
+     "avg_min": 29.5
+    },
+    {
+     "id": 1883251,
+     "title": "Ep1: Take A Bath",
+     "full_title": "Ep1: Take A Bath | Papa and Boy",
+     "show": "Papa and Boy",
+     "bucket": "other",
+     "type": "Means Original",
+     "views": 27,
+     "watch_hours": 2.4,
+     "avg_min": 5.4
+    },
+    {
+     "id": 3317717,
+     "title": "Hope",
+     "full_title": "Hope | Anark",
+     "show": "Anark",
+     "bucket": "creator",
+     "type": "Creator",
+     "views": 1,
+     "watch_hours": 2.4,
+     "avg_min": 145.2
+    },
+    {
+     "id": 4286877,
+     "title": "Devil Put the Coal in the Ground",
+     "full_title": "Devil Put the Coal in the Ground",
+     "show": "Devil Put the Coal in the Ground",
+     "bucket": "other",
+     "type": "Film",
+     "views": 6,
+     "watch_hours": 2.4,
+     "avg_min": 23.8
+    },
+    {
+     "id": 3686568,
+     "title": "Value",
+     "full_title": "Value | Unlearning Economics",
+     "show": "Unlearning Economics",
+     "bucket": "creator",
+     "type": "Creator",
+     "views": 3,
+     "watch_hours": 2.3,
+     "avg_min": 46.9
+    },
+    {
+     "id": 907801,
+     "title": "Ep6: Second Life",
+     "full_title": "Ep6: Second Life | Preserving Worlds",
+     "show": "Preserving Worlds",
+     "bucket": "other",
+     "type": "Means Original",
+     "views": 6,
+     "watch_hours": 2.3,
+     "avg_min": 23.4
+    },
+    {
+     "id": 4404511,
+     "title": "Second Thought After Dark: Inequality",
+     "full_title": "Second Thought After Dark: Inequality | Second Thought",
+     "show": "Second Thought",
+     "bucket": "creator",
+     "type": "Creator",
+     "views": 16,
+     "watch_hours": 2.3,
+     "avg_min": 8.7
+    },
+    {
+     "id": 300422,
+     "title": "Radicalized",
+     "full_title": "Radicalized",
+     "show": "Radicalized",
+     "bucket": "other",
+     "type": "Film",
+     "views": 3,
+     "watch_hours": 2.2,
+     "avg_min": 43.5
+    },
+    {
+     "id": 2897062,
+     "title": "Why Is Everything Turning Into Uber?",
+     "full_title": "Why Is Everything Turning Into Uber? | Second Thought",
+     "show": "Second Thought",
+     "bucket": "creator",
+     "type": "Creator",
+     "views": 12,
+     "watch_hours": 2.1,
+     "avg_min": 10.7
+    },
+    {
+     "id": 4310608,
+     "title": "American Exceptionalism - EP 2",
+     "full_title": "American Exceptionalism - EP 2 | The Deprogram",
+     "show": "The Deprogram",
+     "bucket": "creator",
+     "type": "Creator",
+     "views": 5,
+     "watch_hours": 2.1,
+     "avg_min": 25.2
+    },
+    {
+     "id": 1162738,
+     "title": "Ep2: Fuck Modernism!",
+     "full_title": "Ep2: Fuck Modernism! | Seize The Memes",
+     "show": "Seize The Memes",
+     "bucket": "other",
+     "type": "Means Original",
+     "views": 8,
+     "watch_hours": 2.1,
+     "avg_min": 15.6
+    },
+    {
+     "id": 2938171,
+     "title": "The Loud Spring (ENGLISH)",
+     "full_title": "The Loud Spring (ENGLISH)",
+     "show": "The Loud Spring (ENGLISH)",
+     "bucket": "other",
+     "type": "Film",
+     "views": 5,
+     "watch_hours": 2.1,
+     "avg_min": 24.6
+    },
+    {
+     "id": 4412533,
+     "title": "Overzelous Zionism (Ft. Overzealots) - Episode 256",
+     "full_title": "Overzelous Zionism (Ft. Overzealots) - Episode 256 | The Deprogram",
+     "show": "The Deprogram",
+     "bucket": "creator",
+     "type": "Creator",
+     "views": 3,
+     "watch_hours": 2.0,
+     "avg_min": 39.9
+    },
+    {
+     "id": 4312293,
+     "title": "Failed State",
+     "full_title": "Failed State",
+     "show": "Failed State",
+     "bucket": "other",
+     "type": "Film",
+     "views": 3,
+     "watch_hours": 1.9,
+     "avg_min": 38.6
+    },
+    {
+     "id": 4393992,
+     "title": "Why America Supports Israel: The Full Story",
+     "full_title": "Why America Supports Israel: The Full Story | 1Dime",
+     "show": "1Dime",
+     "bucket": "creator",
+     "type": "Creator",
+     "views": 3,
+     "watch_hours": 1.9,
+     "avg_min": 38.2
+    },
+    {
+     "id": 4353541,
+     "title": "Criticism is Dead. Long Live Criticism.",
+     "full_title": "Criticism is Dead. Long Live Criticism. | Michael Burns",
+     "show": "Michael Burns",
+     "bucket": "creator",
+     "type": "Creator",
+     "views": 5,
+     "watch_hours": 1.9,
+     "avg_min": 22.3
+    },
+    {
+     "id": 4357798,
+     "title": "The Stock Market is Not What You Think It Is.",
+     "full_title": "The Stock Market is Not What You Think It Is. | NonCompete",
+     "show": "NonCompete",
+     "bucket": "creator",
+     "type": "Creator",
+     "views": 3,
+     "watch_hours": 1.9,
+     "avg_min": 37.1
+    },
+    {
+     "id": 4310607,
+     "title": "Introduction - EP 1",
+     "full_title": "Introduction - EP 1 | The Deprogram",
+     "show": "The Deprogram",
+     "bucket": "creator",
+     "type": "Creator",
+     "views": 4,
+     "watch_hours": 1.8,
+     "avg_min": 27.6
+    },
+    {
+     "id": 4376905,
+     "title": "Why are they trying to make you hate disabled people?",
+     "full_title": "Why are they trying to make you hate disabled people? | revolutionaryth0t",
+     "show": "revolutionaryth0t",
+     "bucket": "creator",
+     "type": "Creator",
+     "views": 5,
+     "watch_hours": 1.8,
+     "avg_min": 21.8
+    },
+    {
+     "id": 2898862,
+     "title": "The New F-Word | EP1: Who Are You Calling a Fascist?",
+     "full_title": "The New F-Word | EP1: Who Are You Calling a Fascist? | Second Thought",
+     "show": "Second Thought",
+     "bucket": "creator",
+     "type": "Creator",
+     "views": 7,
+     "watch_hours": 1.8,
+     "avg_min": 15.3
+    },
+    {
+     "id": 2898868,
+     "title": "The New F-Word | EP5: How Fascism Survived the Post-War Era",
+     "full_title": "The New F-Word | EP5: How Fascism Survived the Post-War Era | Second Thought",
+     "show": "Second Thought",
+     "bucket": "creator",
+     "type": "Creator",
+     "views": 3,
+     "watch_hours": 1.8,
+     "avg_min": 35.7
+    },
+    {
+     "id": 4353177,
+     "title": "Second Thought After Dark: Dictatorship of the Bourgeoisie",
+     "full_title": "Second Thought After Dark: Dictatorship of the Bourgeoisie | Second Thought",
+     "show": "Second Thought",
+     "bucket": "creator",
+     "type": "Creator",
+     "views": 9,
+     "watch_hours": 1.8,
+     "avg_min": 11.7
+    },
+    {
+     "id": 907793,
+     "title": "Ep3: Myst Online",
+     "full_title": "Ep3: Myst Online | Preserving Worlds",
+     "show": "Preserving Worlds",
+     "bucket": "other",
+     "type": "Means Original",
+     "views": 6,
+     "watch_hours": 1.8,
+     "avg_min": 17.6
+    },
+    {
+     "id": 4365439,
+     "title": "How Did It Get This Bad?",
+     "full_title": "How Did It Get This Bad? | Second Thought",
+     "show": "Second Thought",
+     "bucket": "creator",
+     "type": "Creator",
+     "views": 11,
+     "watch_hours": 1.8,
+     "avg_min": 9.6
+    },
+    {
+     "id": 3742212,
+     "title": "Ep1: Clout",
+     "full_title": "Ep1: Clout | Seize The Memes",
+     "show": "Seize The Memes",
+     "bucket": "other",
+     "type": "Means Original",
+     "views": 5,
+     "watch_hours": 1.7,
+     "avg_min": 20.9
+    },
+    {
+     "id": 4286905,
+     "title": "The Last Command",
+     "full_title": "The Last Command",
+     "show": "The Last Command",
+     "bucket": "other",
+     "type": "Film",
+     "views": 1,
+     "watch_hours": 1.7,
+     "avg_min": 104.0
+    }
+   ],
+   "buckets": {
+    "creator": {
+     "count": 51,
+     "views": 1418,
+     "watch_hours": 440.1,
+     "by_type": {
+      "Creator": {
+       "views": 1418,
+       "watch_hours": 440.1,
+       "count": 51
+      }
+     }
+    },
+    "other": {
+     "count": 41,
+     "views": 547,
+     "watch_hours": 204.9,
+     "by_type": {
+      "Means Original": {
+       "views": 188,
+       "watch_hours": 66.6,
+       "count": 10
+      },
+      "Film": {
+       "views": 322,
+       "watch_hours": 127.5,
+       "count": 28
+      },
+      "Series": {
+       "views": 37,
+       "watch_hours": 10.8,
+       "count": 3
+      }
+     }
+    },
+    "mmn": {
+     "count": 8,
+     "views": 991,
+     "watch_hours": 225.0,
+     "by_type": {
+      "Means Original": {
+       "views": 991,
+       "watch_hours": 225.0,
+       "count": 8
+      }
+     }
+    }
+   },
+   "shows": {
+    "creator": [
+     {
+      "show": "Unlearning Economics",
+      "type": "Creator",
+      "views": 234,
+      "watch_hours": 99.8,
+      "videos": 8
+     },
+     {
+      "show": "Second Thought",
+      "type": "Creator",
+      "views": 413,
+      "watch_hours": 90.0,
+      "videos": 10
+     },
+     {
+      "show": "Michael Burns",
+      "type": "Creator",
+      "views": 125,
+      "watch_hours": 41.2,
+      "videos": 3
+     },
+     {
+      "show": "NonCompete",
+      "type": "Creator",
+      "views": 87,
+      "watch_hours": 40.0,
+      "videos": 3
+     },
+     {
+      "show": "Luna Oi!",
+      "type": "Creator",
+      "views": 112,
+      "watch_hours": 29.2,
+      "videos": 2
+     },
+     {
+      "show": "Our Changing Climate",
+      "type": "Creator",
+      "views": 135,
+      "watch_hours": 28.0,
+      "videos": 4
+     },
+     {
+      "show": "The Marxist Project",
+      "type": "Creator",
+      "views": 93,
+      "watch_hours": 25.0,
+      "videos": 3
+     },
+     {
+      "show": "The Deprogram",
+      "type": "Creator",
+      "views": 41,
+      "watch_hours": 24.1,
+      "videos": 8
+     },
+     {
+      "show": "The Valley Labor Report",
+      "type": "Creator",
+      "views": 25,
+      "watch_hours": 20.1,
+      "videos": 1
+     },
+     {
+      "show": "Prince Shakur",
+      "type": "Creator",
+      "views": 43,
+      "watch_hours": 10.6,
+      "videos": 1
+     },
+     {
+      "show": "revolutionaryth0t",
+      "type": "Creator",
+      "views": 26,
+      "watch_hours": 6.9,
+      "videos": 2
+     },
+     {
+      "show": "Positive Leftist News",
+      "type": "Creator",
+      "views": 32,
+      "watch_hours": 6.6,
+      "videos": 1
+     },
+     {
+      "show": "Chill Goblin",
+      "type": "Creator",
+      "views": 6,
+      "watch_hours": 6.5,
+      "videos": 1
+     },
+     {
+      "show": "Hakim",
+      "type": "Creator",
+      "views": 24,
+      "watch_hours": 4.5,
+      "videos": 1
+     },
+     {
+      "show": "Meeka le Fay",
+      "type": "Creator",
+      "views": 18,
+      "watch_hours": 3.3,
+      "videos": 1
+     },
+     {
+      "show": "Anark",
+      "type": "Creator",
+      "views": 1,
+      "watch_hours": 2.4,
+      "videos": 1
+     },
+     {
+      "show": "1Dime",
+      "type": "Creator",
+      "views": 3,
+      "watch_hours": 1.9,
+      "videos": 1
+     }
+    ],
+    "other": [
+     {
+      "show": "By Any Means",
+      "type": "Means Original",
+      "views": 85,
+      "watch_hours": 46.9,
+      "videos": 2
+     },
+     {
+      "show": "Cuba After Castro: The Island in the Crosshairs",
+      "type": "Film",
+      "views": 31,
+      "watch_hours": 17.6,
+      "videos": 1
+     },
+     {
+      "show": "Leviathan",
+      "type": "Film",
+      "views": 40,
+      "watch_hours": 10.0,
+      "videos": 1
+     },
+     {
+      "show": "The Hobbit",
+      "type": "Film",
+      "views": 13,
+      "watch_hours": 8.2,
+      "videos": 1
+     },
+     {
+      "show": "Seize The Memes",
+      "type": "Means Original",
+      "views": 36,
+      "watch_hours": 7.8,
+      "videos": 3
+     },
+     {
+      "show": "UNION",
+      "type": "Film",
+      "views": 9,
+      "watch_hours": 7.7,
+      "videos": 1
+     },
+     {
+      "show": "CAPITALISM (6-part series)",
+      "type": "Series",
+      "views": 22,
+      "watch_hours": 7.0,
+      "videos": 2
+     },
+     {
+      "show": "Worlds of Ursula K. Le Guin",
+      "type": "Film",
+      "views": 12,
+      "watch_hours": 6.8,
+      "videos": 1
+     },
+     {
+      "show": "Miss Me Yet",
+      "type": "Means Original",
+      "views": 28,
+      "watch_hours": 5.4,
+      "videos": 2
+     },
+     {
+      "show": "It Happened on Fifth Avenue",
+      "type": "Film",
+      "views": 7,
+      "watch_hours": 5.2,
+      "videos": 1
+     },
+     {
+      "show": "(English CC) Red Army / P.F.L.P: Declaration of World War",
+      "type": "Film",
+      "views": 19,
+      "watch_hours": 4.8,
+      "videos": 1
+     },
+     {
+      "show": "Salt of the Earth",
+      "type": "Film",
+      "views": 9,
+      "watch_hours": 4.7,
+      "videos": 1
+     },
+     {
+      "show": "Charade",
+      "type": "Film",
+      "views": 3,
+      "watch_hours": 4.4,
+      "videos": 1
+     },
+     {
+      "show": "Gaza Fights for Freedom",
+      "type": "Film",
+      "views": 16,
+      "watch_hours": 4.4,
+      "videos": 1
+     },
+     {
+      "show": "Preserving Worlds",
+      "type": "Means Original",
+      "views": 12,
+      "watch_hours": 4.1,
+      "videos": 2
+     },
+     {
+      "show": "Marty Stouffer's Wild America",
+      "type": "Series",
+      "views": 15,
+      "watch_hours": 3.8,
+      "videos": 1
+     },
+     {
+      "show": "Florence, Arizona",
+      "type": "Film",
+      "views": 3,
+      "watch_hours": 3.8,
+      "videos": 1
+     },
+     {
+      "show": "The Little Shop of Horrors",
+      "type": "Film",
+      "views": 18,
+      "watch_hours": 3.8,
+      "videos": 1
+     },
+     {
+      "show": "Revolution of the Heart: The Dorothy Day Story",
+      "type": "Film",
+      "views": 7,
+      "watch_hours": 3.8,
+      "videos": 1
+     },
+     {
+      "show": "The Cocoanuts",
+      "type": "Film",
+      "views": 11,
+      "watch_hours": 3.7,
+      "videos": 1
+     },
+     {
+      "show": "Revolution Selfie: The Red Battalion",
+      "type": "Film",
+      "views": 5,
+      "watch_hours": 3.7,
+      "videos": 1
+     },
+     {
+      "show": "Santa Claus Conquers the Martians",
+      "type": "Film",
+      "views": 13,
+      "watch_hours": 3.6,
+      "videos": 1
+     },
+     {
+      "show": "Nomad: In the Footsteps of Bruce Chatwin",
+      "type": "Film",
+      "views": 5,
+      "watch_hours": 3.5,
+      "videos": 1
+     },
+     {
+      "show": "The Chinese Connection",
+      "type": "Film",
+      "views": 13,
+      "watch_hours": 3.5,
+      "videos": 1
+     },
+     {
+      "show": "My Man Godfrey",
+      "type": "Film",
+      "views": 3,
+      "watch_hours": 3.2,
+      "videos": 1
+     },
+     {
+      "show": "Sarah Vaccine",
+      "type": "Film",
+      "views": 58,
+      "watch_hours": 3.2,
+      "videos": 1
+     },
+     {
+      "show": "Nocturama",
+      "type": "Film",
+      "views": 2,
+      "watch_hours": 2.6,
+      "videos": 1
+     },
+     {
+      "show": "His Girl Friday",
+      "type": "Film",
+      "views": 2,
+      "watch_hours": 2.5,
+      "videos": 1
+     },
+     {
+      "show": "Animal Farm",
+      "type": "Film",
+      "views": 5,
+      "watch_hours": 2.5,
+      "videos": 1
+     },
+     {
+      "show": "Papa and Boy",
+      "type": "Means Original",
+      "views": 27,
+      "watch_hours": 2.4,
+      "videos": 1
+     },
+     {
+      "show": "Devil Put the Coal in the Ground",
+      "type": "Film",
+      "views": 6,
+      "watch_hours": 2.4,
+      "videos": 1
+     },
+     {
+      "show": "Radicalized",
+      "type": "Film",
+      "views": 3,
+      "watch_hours": 2.2,
+      "videos": 1
+     },
+     {
+      "show": "The Loud Spring (ENGLISH)",
+      "type": "Film",
+      "views": 5,
+      "watch_hours": 2.1,
+      "videos": 1
+     },
+     {
+      "show": "Failed State",
+      "type": "Film",
+      "views": 3,
+      "watch_hours": 1.9,
+      "videos": 1
+     },
+     {
+      "show": "The Last Command",
+      "type": "Film",
+      "views": 1,
+      "watch_hours": 1.7,
+      "videos": 1
+     }
+    ],
+    "mmn": [
+     {
+      "show": "Means Morning News",
+      "type": "Means Original",
+      "views": 991,
+      "watch_hours": 225.0,
+      "videos": 8
+     }
+    ]
+   },
+   "top50": {
+    "creator": 379.1,
+    "other": 140.2,
+    "mmn": 221.5
+   }
+  }
+ },
+ "new_titles": {
+  "cutoff": "2026-09-01",
+  "median_views_per_week": 7.2,
+  "titles": [
+   {
+    "id": 4418079,
+    "title": "Speedy",
+    "type": "Film",
+    "added": "2026-11-01",
+    "duration": 5114,
+    "visible": true,
+    "views": 3,
+    "wt": 2067,
+    "views_7d": 0,
+    "wt_7d": 0,
+    "last_view": "2026-11-16",
+    "days_live": 29,
+    "views_per_week": 0.7,
+    "hours_per_week": 0.1,
+    "watch_hours": 0.6,
+    "watch_hours_7d": 0.0,
+    "avg_min": 11.5,
+    "completion": 0.13,
+    "flags": [
+     "Gone quiet",
+     "Well below typical"
+    ],
+    "needs_push": true
+   },
+   {
+    "id": 4418072,
+    "title": "Meet John Doe",
+    "type": "Film",
+    "added": "2026-11-01",
+    "duration": 7389,
+    "visible": true,
+    "views": 5,
+    "wt": 18946,
+    "views_7d": 0,
+    "wt_7d": 0,
+    "last_view": "2026-11-14",
+    "days_live": 29,
+    "views_per_week": 1.2,
+    "hours_per_week": 1.3,
+    "watch_hours": 5.3,
+    "watch_hours_7d": 0.0,
+    "avg_min": 63.2,
+    "completion": 0.51,
+    "flags": [
+     "Gone quiet",
+     "Well below typical"
+    ],
+    "needs_push": true
+   },
+   {
+    "id": 4418069,
+    "title": "His Girl Friday",
+    "type": "Film",
+    "added": "2026-11-01",
+    "duration": 5301,
+    "visible": true,
+    "views": 6,
+    "wt": 19546,
+    "views_7d": 2,
+    "wt_7d": 8865,
+    "last_view": "2026-11-30",
+    "days_live": 29,
+    "views_per_week": 1.4,
+    "hours_per_week": 1.3,
+    "watch_hours": 5.4,
+    "watch_hours_7d": 2.5,
+    "avg_min": 54.3,
+    "completion": 0.61,
+    "flags": [
+     "Well below typical"
+    ],
+    "needs_push": true
+   },
+   {
+    "id": 4418080,
+    "title": "Sunrise",
+    "type": "Film",
+    "added": "2026-11-01",
+    "duration": 5665,
+    "visible": true,
+    "views": 7,
+    "wt": 4268,
+    "views_7d": 3,
+    "wt_7d": 3840,
+    "last_view": "2026-11-27",
+    "days_live": 29,
+    "views_per_week": 1.7,
+    "hours_per_week": 0.3,
+    "watch_hours": 1.2,
+    "watch_hours_7d": 1.1,
+    "avg_min": 10.2,
+    "completion": 0.11,
+    "flags": [
+     "Well below typical"
+    ],
+    "needs_push": true
+   },
+   {
+    "id": 4367919,
+    "title": "The Driller Killer",
+    "type": "Film",
+    "added": "2026-10-01",
+    "duration": 6070,
+    "visible": true,
+    "note": "Also in Classic Horror (Halloween)",
+    "views": 18,
+    "wt": 37859,
+    "views_7d": 1,
+    "wt_7d": 473,
+    "last_view": "2026-11-30",
+    "days_live": 60,
+    "views_per_week": 2.1,
+    "hours_per_week": 1.2,
+    "watch_hours": 10.5,
+    "watch_hours_7d": 0.1,
+    "avg_min": 35.1,
+    "completion": 0.35,
+    "flags": [
+     "Well below typical"
+    ],
+    "needs_push": true
+   },
+   {
+    "id": 4418071,
+    "title": "It Happened on Fifth Avenue",
+    "type": "Film",
+    "added": "2026-11-01",
+    "duration": 6917,
+    "visible": true,
+    "views": 13,
+    "wt": 35418,
+    "views_7d": 7,
+    "wt_7d": 18677,
+    "last_view": "2026-11-28",
+    "days_live": 29,
+    "views_per_week": 3.1,
+    "hours_per_week": 2.4,
+    "watch_hours": 9.8,
+    "watch_hours_7d": 5.2,
+    "avg_min": 45.4,
+    "completion": 0.39,
+    "flags": [
+     "Well below typical"
+    ],
+    "needs_push": true
+   },
+   {
+    "id": 4418068,
+    "title": "The General",
+    "type": "Film",
+    "added": "2026-11-01",
+    "duration": 4726,
+    "visible": true,
+    "views": 14,
+    "wt": 21234,
+    "views_7d": 1,
+    "wt_7d": 1289,
+    "last_view": "2026-11-23",
+    "days_live": 29,
+    "views_per_week": 3.4,
+    "hours_per_week": 1.4,
+    "watch_hours": 5.9,
+    "watch_hours_7d": 0.4,
+    "avg_min": 25.3,
+    "completion": 0.32,
+    "flags": [
+     "Well below typical"
+    ],
+    "needs_push": true
+   },
+   {
+    "id": 4418066,
+    "title": "Charade",
+    "type": "Film",
+    "added": "2026-11-01",
+    "duration": 6813,
+    "visible": true,
+    "views": 18,
+    "wt": 44548,
+    "views_7d": 3,
+    "wt_7d": 15873,
+    "last_view": "2026-11-28",
+    "days_live": 29,
+    "views_per_week": 4.3,
+    "hours_per_week": 3.0,
+    "watch_hours": 12.4,
+    "watch_hours_7d": 4.4,
+    "avg_min": 41.2,
+    "completion": 0.36,
+    "flags": [
+     "Below typical"
+    ],
+    "needs_push": true
+   },
+   {
+    "id": 4418083,
+    "title": "The Cocoanuts",
+    "type": "Film",
+    "added": "2026-11-01",
+    "duration": 5578,
+    "visible": true,
+    "views": 26,
+    "wt": 42135,
+    "views_7d": 11,
+    "wt_7d": 13494,
+    "last_view": "2026-11-29",
+    "days_live": 29,
+    "views_per_week": 6.3,
+    "hours_per_week": 2.8,
+    "watch_hours": 11.7,
+    "watch_hours_7d": 3.7,
+    "avg_min": 27.0,
+    "completion": 0.29,
+    "flags": [
+     "Below typical"
+    ],
+    "needs_push": true
+   },
+   {
+    "id": 4418077,
+    "title": "Salt of the Earth",
+    "type": "Film",
+    "added": "2026-11-01",
+    "duration": 5561,
+    "visible": true,
+    "views": 28,
+    "wt": 62462,
+    "views_7d": 9,
+    "wt_7d": 16956,
+    "last_view": "2026-11-30",
+    "days_live": 29,
+    "views_per_week": 6.8,
+    "hours_per_week": 4.2,
+    "watch_hours": 17.4,
+    "watch_hours_7d": 4.7,
+    "avg_min": 37.2,
+    "completion": 0.4,
+    "flags": [
+     "Below typical"
+    ],
+    "needs_push": true
+   },
+   {
+    "id": 4418078,
+    "title": "Santa Claus Conquers the Martians",
+    "type": "Film",
+    "added": "2026-11-01",
+    "duration": 4863,
+    "visible": true,
+    "views": 29,
+    "wt": 19663,
+    "views_7d": 13,
+    "wt_7d": 13118,
+    "last_view": "2026-11-29",
+    "days_live": 29,
+    "views_per_week": 7.0,
+    "hours_per_week": 1.3,
+    "watch_hours": 5.5,
+    "watch_hours_7d": 3.6,
+    "avg_min": 11.3,
+    "completion": 0.14,
+    "flags": [
+     "Below typical"
+    ],
+    "needs_push": true
+   },
+   {
+    "id": 4418075,
+    "title": "Revolution of the Heart: The Dorothy Day Story",
+    "type": "Film",
+    "added": "2026-11-01",
+    "duration": 3406,
+    "visible": true,
+    "views": 30,
+    "wt": 62418,
+    "views_7d": 7,
+    "wt_7d": 13652,
+    "last_view": "2026-11-29",
+    "days_live": 29,
+    "views_per_week": 7.2,
+    "hours_per_week": 4.2,
+    "watch_hours": 17.3,
+    "watch_hours_7d": 3.8,
+    "avg_min": 34.7,
+    "completion": 0.61,
+    "flags": [],
+    "needs_push": false
+   },
+   {
+    "id": 4418081,
+    "title": "The Brother from Another Planet",
+    "type": "Film",
+    "added": "2026-11-01",
+    "duration": 6519,
+    "visible": true,
+    "views": 31,
+    "wt": 43080,
+    "views_7d": 7,
+    "wt_7d": 4312,
+    "last_view": "2026-11-29",
+    "days_live": 29,
+    "views_per_week": 7.5,
+    "hours_per_week": 2.9,
+    "watch_hours": 12.0,
+    "watch_hours_7d": 1.2,
+    "avg_min": 23.2,
+    "completion": 0.21,
+    "flags": [],
+    "needs_push": false
+   },
+   {
+    "id": 4418073,
+    "title": "My Man Godfrey",
+    "type": "Film",
+    "added": "2026-11-01",
+    "duration": 5609,
+    "visible": true,
+    "views": 36,
+    "wt": 77760,
+    "views_7d": 3,
+    "wt_7d": 11625,
+    "last_view": "2026-11-29",
+    "days_live": 29,
+    "views_per_week": 8.7,
+    "hours_per_week": 5.2,
+    "watch_hours": 21.6,
+    "watch_hours_7d": 3.2,
+    "avg_min": 36.0,
+    "completion": 0.39,
+    "flags": [],
+    "needs_push": false
+   },
+   {
+    "id": 4372720,
+    "title": "Kitchen Conversations",
+    "type": "Short film",
+    "added": "2026-09-29",
+    "duration": 758,
+    "visible": true,
+    "views": 93,
+    "wt": 40863,
+    "views_7d": 0,
+    "wt_7d": 0,
+    "last_view": "2026-11-19",
+    "days_live": 62,
+    "views_per_week": 10.5,
+    "hours_per_week": 1.3,
+    "watch_hours": 11.4,
+    "watch_hours_7d": 0.0,
+    "avg_min": 7.3,
+    "completion": 0.58,
+    "flags": [
+     "Gone quiet"
+    ],
+    "needs_push": true
+   },
+   {
+    "id": 4367975,
+    "title": "The Hobbit",
+    "type": "Film",
+    "added": "2026-10-01",
+    "duration": 4672,
+    "visible": true,
+    "note": "Also in Little Monsters (Halloween)",
+    "views": 94,
+    "wt": 145199,
+    "views_7d": 13,
+    "wt_7d": 29359,
+    "last_view": "2026-11-29",
+    "days_live": 60,
+    "views_per_week": 11.0,
+    "hours_per_week": 4.7,
+    "watch_hours": 40.3,
+    "watch_hours_7d": 8.2,
+    "avg_min": 25.7,
+    "completion": 0.33,
+    "flags": [],
+    "needs_push": false
+   },
+   {
+    "id": 4418082,
+    "title": "The Chinese Connection",
+    "type": "Film",
+    "added": "2026-11-01",
+    "duration": 7463,
+    "visible": true,
+    "views": 51,
+    "wt": 65042,
+    "views_7d": 13,
+    "wt_7d": 12621,
+    "last_view": "2026-11-30",
+    "days_live": 29,
+    "views_per_week": 12.3,
+    "hours_per_week": 4.4,
+    "watch_hours": 18.1,
+    "watch_hours_7d": 3.5,
+    "avg_min": 21.3,
+    "completion": 0.17,
+    "flags": [],
+    "needs_push": false
+   },
+   {
+    "id": 4418084,
+    "title": "The Little Shop of Horrors",
+    "type": "Film",
+    "added": "2026-11-01",
+    "duration": 4320,
+    "visible": true,
+    "views": 57,
+    "wt": 56423,
+    "views_7d": 18,
+    "wt_7d": 13680,
+    "last_view": "2026-11-30",
+    "days_live": 29,
+    "views_per_week": 13.8,
+    "hours_per_week": 3.8,
+    "watch_hours": 15.7,
+    "watch_hours_7d": 3.8,
+    "avg_min": 16.5,
+    "completion": 0.23,
+    "flags": [],
+    "needs_push": false
+   },
+   {
+    "id": 4355385,
+    "title": "Zedé",
+    "type": "Means Original",
+    "added": "2026-09-18",
+    "duration": 4728,
+    "visible": true,
+    "show": "By Any Means",
+    "views": 197,
+    "wt": 289676,
+    "views_7d": 2,
+    "wt_7d": 47,
+    "last_view": "2026-11-29",
+    "days_live": 73,
+    "views_per_week": 18.9,
+    "hours_per_week": 7.7,
+    "watch_hours": 80.5,
+    "watch_hours_7d": 0.0,
+    "avg_min": 24.5,
+    "completion": 0.31,
+    "flags": [],
+    "needs_push": false
+   },
+   {
+    "id": 4335885,
+    "title": "Greg Stoker",
+    "type": "Means Original",
+    "added": "2026-09-04",
+    "duration": 3463,
+    "visible": true,
+    "show": "By Any Means",
+    "views": 308,
+    "wt": 501788,
+    "views_7d": 3,
+    "wt_7d": 1354,
+    "last_view": "2026-11-27",
+    "days_live": 87,
+    "views_per_week": 24.8,
+    "hours_per_week": 11.2,
+    "watch_hours": 139.4,
+    "watch_hours_7d": 0.4,
+    "avg_min": 27.2,
+    "completion": 0.47,
+    "flags": [],
+    "needs_push": false
+   },
+   {
+    "id": 4415413,
+    "title": "Marty Stouffer's Wild America (30 episodes)",
+    "type": "Series",
+    "added": "2026-10-27",
+    "duration": null,
+    "visible": true,
+    "collection": true,
+    "views": 149,
+    "wt": 158031,
+    "views_7d": 30,
+    "wt_7d": 34293,
+    "last_view": "2026-11-30",
+    "days_live": 34,
+    "views_per_week": 30.7,
+    "hours_per_week": 9.0,
+    "watch_hours": 43.9,
+    "watch_hours_7d": 9.5,
+    "avg_min": 17.7,
+    "completion": null,
+    "flags": [],
+    "needs_push": false
+   },
+   {
+    "id": 4419229,
+    "title": "A.I. is a Weapon",
+    "type": "Means Original",
+    "added": "2026-10-30",
+    "duration": 4529,
+    "visible": true,
+    "show": "By Any Means",
+    "views": 188,
+    "wt": 377896,
+    "views_7d": 11,
+    "wt_7d": 15918,
+    "last_view": "2026-11-29",
+    "days_live": 31,
+    "views_per_week": 42.5,
+    "hours_per_week": 23.7,
+    "watch_hours": 105.0,
+    "watch_hours_7d": 4.4,
+    "avg_min": 33.5,
+    "completion": 0.44,
+    "flags": [],
+    "needs_push": false
+   },
+   {
+    "id": 4454278,
+    "title": "@iheartunions",
+    "type": "Means Original",
+    "added": "2026-11-24",
+    "duration": 5453,
+    "visible": true,
+    "show": "By Any Means",
+    "views": 74,
+    "wt": 152897,
+    "views_7d": 74,
+    "wt_7d": 152897,
+    "last_view": "2026-11-30",
+    "days_live": 6,
+    "views_per_week": 74.0,
+    "hours_per_week": 42.5,
+    "watch_hours": 42.5,
+    "watch_hours_7d": 42.5,
+    "avg_min": 34.4,
+    "completion": 0.38,
+    "flags": [],
+    "needs_push": false
+   }
+  ]
+ },
+ "derived": false
+}
