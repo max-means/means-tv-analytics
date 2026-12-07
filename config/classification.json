@@ -74,6 +74,10 @@
     {
       "regex": " \\| Unicorn Riot$",
       "series": "Unicorn Riot"
+    },
+    {
+      "regex": " \\| Crackhead Barney$",
+      "series": "Crackhead Barney"
     }
   ],
   "series_ids": {
